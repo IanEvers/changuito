@@ -1,0 +1,2135 @@
+[
+ {
+  "id": "avena_banana_chia",
+  "name": "Avena cocida con banana y chía",
+  "kind": "desayuno",
+  "minutes": 10,
+  "ingredients": [
+   {
+    "id": "avena",
+    "g": 50
+   },
+   {
+    "id": "leche",
+    "g": 200
+   },
+   {
+    "id": "banana",
+    "g": 120
+   },
+   {
+    "id": "chia",
+    "g": 10
+   }
+  ],
+  "steps": [
+   "Poné la avena con la leche en una olla chica a fuego medio.",
+   "Revolvé 4–5 minutos hasta que espese.",
+   "Pisá media banana y mezclala con la avena; la otra mitad cortala en rodajas arriba.",
+   "Terminá con la chía por encima."
+  ],
+  "tip": "Si la dejás preparada de noche en la heladera (sin cocinar) queda tipo overnight oats.",
+  "seasoning": "Canela a gusto"
+ },
+ {
+  "id": "yogur_avena_manzana",
+  "name": "Yogur con avena, manzana y nueces",
+  "kind": "desayuno",
+  "minutes": 5,
+  "ingredients": [
+   {
+    "id": "yogur",
+    "g": 200
+   },
+   {
+    "id": "avena",
+    "g": 30
+   },
+   {
+    "id": "manzana",
+    "g": 150
+   },
+   {
+    "id": "nueces",
+    "g": 15
+   }
+  ],
+  "steps": [
+   "Cortá la manzana en cubitos.",
+   "Serví el yogur en un bowl y sumá la avena, la manzana y las nueces picadas."
+  ],
+  "tip": "",
+  "seasoning": "Canela a gusto"
+ },
+ {
+  "id": "tostadas_untable_tomate",
+  "name": "Tostadas integrales con queso untable y tomate",
+  "kind": "desayuno",
+  "minutes": 5,
+  "ingredients": [
+   {
+    "id": "pan_integral",
+    "g": 60
+   },
+   {
+    "id": "queso_untable",
+    "g": 30
+   },
+   {
+    "id": "tomate",
+    "g": 100
+   }
+  ],
+  "steps": [
+   "Tostá el pan.",
+   "Untá el queso y poné rodajas de tomate arriba."
+  ],
+  "tip": "",
+  "seasoning": "Sal, orégano y un chorrito de aceite de oliva"
+ },
+ {
+  "id": "revuelto_tostadas",
+  "name": "Huevos revueltos con tostadas integrales",
+  "kind": "desayuno",
+  "minutes": 10,
+  "ingredients": [
+   {
+    "id": "huevo",
+    "g": 100
+   },
+   {
+    "id": "pan_integral",
+    "g": 54
+   },
+   {
+    "id": "aceite_girasol",
+    "g": 4
+   },
+   {
+    "id": "tomate",
+    "g": 80
+   }
+  ],
+  "steps": [
+   "Batí los huevos con una pizca de sal.",
+   "Cocinalos en una sartén con el aceite a fuego bajo, revolviendo, hasta que cuajen.",
+   "Serví con el pan tostado y el tomate en rodajas."
+  ],
+  "tip": "",
+  "seasoning": "Sal y pimienta"
+ },
+ {
+  "id": "tostadas_mani_banana",
+  "name": "Tostadas con pasta de maní y banana",
+  "kind": "desayuno",
+  "minutes": 5,
+  "ingredients": [
+   {
+    "id": "pan_integral",
+    "g": 54
+   },
+   {
+    "id": "mantequilla_mani",
+    "g": 20
+   },
+   {
+    "id": "banana",
+    "g": 120
+   }
+  ],
+  "steps": [
+   "Tostá el pan.",
+   "Untá la pasta de maní y cubrí con rodajas de banana."
+  ],
+  "tip": "",
+  "seasoning": ""
+ },
+ {
+  "id": "licuado_banana_avena",
+  "name": "Licuado de banana, avena y lino",
+  "kind": "desayuno",
+  "minutes": 5,
+  "ingredients": [
+   {
+    "id": "leche",
+    "g": 250
+   },
+   {
+    "id": "banana",
+    "g": 120
+   },
+   {
+    "id": "avena",
+    "g": 20
+   },
+   {
+    "id": "lino",
+    "g": 8
+   }
+  ],
+  "steps": [
+   "Poné todo en la licuadora.",
+   "Licuá 1 minuto hasta que quede liso. Tomalo en el momento."
+  ],
+  "tip": "",
+  "seasoning": ""
+ },
+ {
+  "id": "pudding_chia_frutillas",
+  "name": "Pudding de chía con frutillas",
+  "kind": "desayuno",
+  "minutes": 5,
+  "ingredients": [
+   {
+    "id": "leche",
+    "g": 200
+   },
+   {
+    "id": "chia",
+    "g": 25
+   },
+   {
+    "id": "frutilla",
+    "g": 120
+   },
+   {
+    "id": "azucar",
+    "g": 5
+   }
+  ],
+  "steps": [
+   "Mezclá la leche con la chía y el azúcar.",
+   "Dejalo en la heladera mínimo 4 horas (ideal de noche) revolviendo una vez a los 15 minutos.",
+   "Serví con las frutillas cortadas."
+  ],
+  "tip": "Se puede hacer para 3 días de una.",
+  "seasoning": ""
+ },
+ {
+  "id": "panqueques_avena",
+  "name": "Panqueques de avena y banana",
+  "kind": "desayuno",
+  "minutes": 15,
+  "ingredients": [
+   {
+    "id": "avena",
+    "g": 50
+   },
+   {
+    "id": "huevo",
+    "g": 50
+   },
+   {
+    "id": "banana",
+    "g": 100
+   },
+   {
+    "id": "leche",
+    "g": 50
+   },
+   {
+    "id": "aceite_girasol",
+    "g": 3
+   }
+  ],
+  "steps": [
+   "Licuá la avena, el huevo, la banana y la leche.",
+   "Cociná cucharadas de la mezcla en una sartén apenas aceitada, 2 minutos de cada lado."
+  ],
+  "tip": "",
+  "seasoning": "Canela a gusto"
+ },
+ {
+  "id": "tostadas_cremoso_mermelada",
+  "name": "Tostadas con queso y mermelada",
+  "kind": "desayuno",
+  "minutes": 5,
+  "ingredients": [
+   {
+    "id": "pan_frances",
+    "g": 60
+   },
+   {
+    "id": "queso_cremoso",
+    "g": 30
+   },
+   {
+    "id": "mermelada",
+    "g": 20
+   }
+  ],
+  "steps": [
+   "Cortá el pan y tostalo.",
+   "Poné una feta de queso y la mermelada arriba."
+  ],
+  "tip": "",
+  "seasoning": ""
+ },
+ {
+  "id": "yogur_mandarina_lino",
+  "name": "Yogur con mandarina y semillas de lino",
+  "kind": "desayuno",
+  "minutes": 5,
+  "ingredients": [
+   {
+    "id": "yogur",
+    "g": 200
+   },
+   {
+    "id": "mandarina",
+    "g": 150
+   },
+   {
+    "id": "lino",
+    "g": 10
+   }
+  ],
+  "steps": [
+   "Pelá la mandarina y separala en gajos.",
+   "Serví el yogur con los gajos y el lino por encima."
+  ],
+  "tip": "",
+  "seasoning": ""
+ },
+ {
+  "id": "manzana_mani",
+  "name": "Manzana con pasta de maní",
+  "kind": "desayuno",
+  "minutes": 3,
+  "ingredients": [
+   {
+    "id": "manzana",
+    "g": 180
+   },
+   {
+    "id": "mantequilla_mani",
+    "g": 20
+   }
+  ],
+  "steps": [
+   "Cortá la manzana en gajos y mojalos en la pasta de maní."
+  ],
+  "tip": "",
+  "seasoning": ""
+ },
+ {
+  "id": "yogur_frutillas_avena",
+  "name": "Yogur con frutillas y avena",
+  "kind": "desayuno",
+  "minutes": 5,
+  "ingredients": [
+   {
+    "id": "yogur",
+    "g": 200
+   },
+   {
+    "id": "frutilla",
+    "g": 120
+   },
+   {
+    "id": "avena",
+    "g": 25
+   }
+  ],
+  "steps": [
+   "Cortá las frutillas.",
+   "Mezclá todo en un bowl."
+  ],
+  "tip": "",
+  "seasoning": ""
+ },
+ {
+  "id": "mani_banana",
+  "name": "Banana y un puñado de maní",
+  "kind": "desayuno",
+  "minutes": 1,
+  "ingredients": [
+   {
+    "id": "banana",
+    "g": 120
+   },
+   {
+    "id": "mani",
+    "g": 25
+   }
+  ],
+  "steps": [
+   "Listo para llevar: una banana y un puñado de maní."
+  ],
+  "tip": "",
+  "seasoning": ""
+ },
+ {
+  "id": "tostada_palta_huevo",
+  "name": "Tostada integral con palta y huevo",
+  "kind": "desayuno",
+  "minutes": 10,
+  "ingredients": [
+   {
+    "id": "pan_integral",
+    "g": 54
+   },
+   {
+    "id": "palta",
+    "g": 60
+   },
+   {
+    "id": "huevo",
+    "g": 50
+   }
+  ],
+  "steps": [
+   "Herví el huevo 9 minutos (o hacelo a la plancha).",
+   "Pisá la palta con sal y limón y untala en el pan tostado.",
+   "Poné el huevo en rodajas arriba."
+  ],
+  "tip": "",
+  "seasoning": "Sal, pimienta y unas gotas de limón"
+ },
+ {
+  "id": "cafe_leche_tostadas_dulce",
+  "name": "Café con leche y tostadas con dulce de leche",
+  "kind": "desayuno",
+  "minutes": 5,
+  "ingredients": [
+   {
+    "id": "leche",
+    "g": 200
+   },
+   {
+    "id": "pan_frances",
+    "g": 50
+   },
+   {
+    "id": "dulce_de_leche",
+    "g": 20
+   }
+  ],
+  "steps": [
+   "Calentá la leche y prepará el café a gusto.",
+   "Tostá el pan y untá el dulce de leche."
+  ],
+  "tip": "Un clásico para cuando hay ganas de algo dulce.",
+  "seasoning": ""
+ },
+ {
+  "id": "guiso_lentejas",
+  "name": "Guiso de lentejas",
+  "kind": "principal",
+  "minutes": 60,
+  "ingredients": [
+   {
+    "id": "lentejas",
+    "g": 80
+   },
+   {
+    "id": "carne_guiso",
+    "g": 60
+   },
+   {
+    "id": "papa",
+    "g": 80
+   },
+   {
+    "id": "zapallo",
+    "g": 80
+   },
+   {
+    "id": "zanahoria",
+    "g": 60
+   },
+   {
+    "id": "cebolla",
+    "g": 50
+   },
+   {
+    "id": "morron",
+    "g": 30
+   },
+   {
+    "id": "tomate_triturado",
+    "g": 80
+   },
+   {
+    "id": "aceite_girasol",
+    "g": 5
+   }
+  ],
+  "steps": [
+   "Dejá las lentejas en remojo 2 horas (o toda la noche) y escurrilas.",
+   "Cortá la carne en cubos chicos y dorala en una olla con el aceite. Sacala.",
+   "En la misma olla rehogá cebolla y morrón picados 5 minutos.",
+   "Sumá la carne, la zanahoria, la papa y el zapallo en cubos, el tomate y las lentejas.",
+   "Cubrí con agua caliente y cociná tapado a fuego bajo 35–40 minutos, revolviendo cada tanto, hasta que espese."
+  ],
+  "tip": "Rinde perfecto para cocinar el doble y congelar porciones.",
+  "seasoning": "Sal, pimentón, comino y laurel"
+ },
+ {
+  "id": "guiso_lentejas_veggie",
+  "name": "Guiso de lentejas vegetariano",
+  "kind": "principal",
+  "minutes": 50,
+  "ingredients": [
+   {
+    "id": "lentejas",
+    "g": 90
+   },
+   {
+    "id": "zapallo",
+    "g": 100
+   },
+   {
+    "id": "zanahoria",
+    "g": 70
+   },
+   {
+    "id": "cebolla",
+    "g": 60
+   },
+   {
+    "id": "morron",
+    "g": 30
+   },
+   {
+    "id": "tomate_triturado",
+    "g": 100
+   },
+   {
+    "id": "arroz_integral",
+    "g": 30
+   },
+   {
+    "id": "aceite_girasol",
+    "g": 8
+   }
+  ],
+  "steps": [
+   "Remojá las lentejas 2 horas y escurrilas.",
+   "Rehogá cebolla y morrón en el aceite.",
+   "Agregá zanahoria y zapallo en cubos, el arroz, las lentejas y el tomate.",
+   "Cubrí con agua y cociná 35 minutos a fuego bajo hasta que esté todo tierno."
+  ],
+  "tip": "",
+  "seasoning": "Sal, pimentón, comino"
+ },
+ {
+  "id": "milanesas_carne_pure",
+  "name": "Milanesas de carne al horno con puré",
+  "kind": "principal",
+  "minutes": 45,
+  "ingredients": [
+   {
+    "id": "carne_nalga",
+    "g": 150
+   },
+   {
+    "id": "huevo",
+    "g": 25
+   },
+   {
+    "id": "pan_rallado",
+    "g": 30
+   },
+   {
+    "id": "papa",
+    "g": 250
+   },
+   {
+    "id": "leche",
+    "g": 30
+   },
+   {
+    "id": "manteca",
+    "g": 5
+   },
+   {
+    "id": "aceite_girasol",
+    "g": 5
+   }
+  ],
+  "steps": [
+   "Pasá los bifes por huevo batido (con ajo y perejil si tenés) y después por pan rallado.",
+   "Ponelas en una placa aceitada y horneá a 200 °C, 10 minutos de cada lado.",
+   "Mientras, herví las papas peladas 20 minutos, escurrilas y pisalas con la leche caliente y la manteca."
+  ],
+  "tip": "",
+  "seasoning": "Sal, ajo y perejil"
+ },
+ {
+  "id": "milanesas_pollo_ensalada",
+  "name": "Milanesas de pollo al horno con ensalada",
+  "kind": "principal",
+  "minutes": 40,
+  "ingredients": [
+   {
+    "id": "pollo_pechuga",
+    "g": 150
+   },
+   {
+    "id": "huevo",
+    "g": 25
+   },
+   {
+    "id": "pan_rallado",
+    "g": 30
+   },
+   {
+    "id": "lechuga",
+    "g": 60
+   },
+   {
+    "id": "tomate",
+    "g": 120
+   },
+   {
+    "id": "zanahoria",
+    "g": 60
+   },
+   {
+    "id": "aceite_girasol",
+    "g": 8
+   }
+  ],
+  "steps": [
+   "Cortá la pechuga en filetes finos.",
+   "Pasalos por huevo batido y pan rallado.",
+   "Horneá a 200 °C en placa aceitada, 8–10 minutos por lado.",
+   "Armá la ensalada con lechuga, tomate y zanahoria rallada."
+  ],
+  "tip": "",
+  "seasoning": "Sal, limón, ajo y perejil"
+ },
+ {
+  "id": "fideos_tuco_carne",
+  "name": "Fideos con tuco de carne",
+  "kind": "principal",
+  "minutes": 35,
+  "ingredients": [
+   {
+    "id": "fideos",
+    "g": 100
+   },
+   {
+    "id": "carne_picada",
+    "g": 80
+   },
+   {
+    "id": "tomate_triturado",
+    "g": 150
+   },
+   {
+    "id": "cebolla",
+    "g": 50
+   },
+   {
+    "id": "zanahoria",
+    "g": 40
+   },
+   {
+    "id": "queso_rallado",
+    "g": 10
+   },
+   {
+    "id": "aceite_girasol",
+    "g": 5
+   }
+  ],
+  "steps": [
+   "Rehogá la cebolla y la zanahoria picadas en el aceite.",
+   "Sumá la carne picada y cociná hasta que pierda el color rosado.",
+   "Agregá el tomate y cociná a fuego bajo 20 minutos.",
+   "Herví los fideos en abundante agua con sal y serví con la salsa y el queso."
+  ],
+  "tip": "",
+  "seasoning": "Sal, orégano, laurel"
+ },
+ {
+  "id": "fideos_integrales_brocoli_pollo",
+  "name": "Fideos integrales con brócoli y pollo",
+  "kind": "principal",
+  "minutes": 25,
+  "ingredients": [
+   {
+    "id": "fideos_integrales",
+    "g": 90
+   },
+   {
+    "id": "brocoli",
+    "g": 150
+   },
+   {
+    "id": "pollo_pechuga",
+    "g": 100
+   },
+   {
+    "id": "ajo",
+    "g": 5
+   },
+   {
+    "id": "aceite_oliva",
+    "g": 10
+   },
+   {
+    "id": "queso_rallado",
+    "g": 10
+   }
+  ],
+  "steps": [
+   "Cortá el pollo en tiras y dorálo en una sartén con la mitad del aceite.",
+   "Herví los fideos; 4 minutos antes del final sumá el brócoli en arbolitos a la misma olla.",
+   "Escurrí y saltealo todo con el pollo, el ajo picado y el resto del aceite.",
+   "Serví con queso rallado."
+  ],
+  "tip": "",
+  "seasoning": "Sal, pimienta, ají molido"
+ },
+ {
+  "id": "tarta_zapallitos",
+  "name": "Tarta de zapallitos",
+  "kind": "principal",
+  "minutes": 50,
+  "ingredients": [
+   {
+    "id": "tapa_tarta",
+    "g": 95
+   },
+   {
+    "id": "zapallito",
+    "g": 250
+   },
+   {
+    "id": "cebolla",
+    "g": 60
+   },
+   {
+    "id": "huevo",
+    "g": 50
+   },
+   {
+    "id": "queso_cremoso",
+    "g": 30
+   }
+  ],
+  "steps": [
+   "Rallá o cortá en cubitos los zapallitos y rehogalos con la cebolla hasta que suelten el agua.",
+   "Dejá entibiar y mezclá con los huevos batidos y el queso en cubitos.",
+   "Forrá una tartera con una tapa, rellená y cubrí con la otra tapa (pinchala con un tenedor).",
+   "Horneá a 200 °C unos 35 minutos hasta que esté dorada."
+  ],
+  "tip": "Una tarta (2 tapas) rinde 4 porciones.",
+  "seasoning": "Sal, pimienta, nuez moscada"
+ },
+ {
+  "id": "tarta_acelga",
+  "name": "Tarta de acelga y ricota",
+  "kind": "principal",
+  "minutes": 50,
+  "ingredients": [
+   {
+    "id": "tapa_tarta",
+    "g": 95
+   },
+   {
+    "id": "acelga",
+    "g": 200
+   },
+   {
+    "id": "cebolla",
+    "g": 50
+   },
+   {
+    "id": "huevo",
+    "g": 60
+   },
+   {
+    "id": "ricota",
+    "g": 50
+   },
+   {
+    "id": "queso_rallado",
+    "g": 10
+   }
+  ],
+  "steps": [
+   "Lavá y picá la acelga; cocinala en una olla tapada 5 minutos y escurrila muy bien.",
+   "Rehogá la cebolla y mezclala con la acelga, la ricota, el queso y los huevos.",
+   "Armá la tarta con las dos tapas y horneá a 200 °C 35 minutos."
+  ],
+  "tip": "Una tarta rinde 4 porciones.",
+  "seasoning": "Sal, pimienta, nuez moscada"
+ },
+ {
+  "id": "pizza_integral",
+  "name": "Pizza casera mitad integral",
+  "kind": "principal",
+  "minutes": 90,
+  "ingredients": [
+   {
+    "id": "harina",
+    "g": 60
+   },
+   {
+    "id": "harina_integral",
+    "g": 40
+   },
+   {
+    "id": "levadura",
+    "g": 2
+   },
+   {
+    "id": "aceite_oliva",
+    "g": 8
+   },
+   {
+    "id": "tomate_triturado",
+    "g": 60
+   },
+   {
+    "id": "mozzarella",
+    "g": 70
+   }
+  ],
+  "steps": [
+   "Mezclá las harinas, la levadura, sal, el aceite y ~65 ml de agua tibia por porción. Amasá 8 minutos.",
+   "Dejá levar tapado 1 hora.",
+   "Estirá en una pizzera aceitada, pintá con el tomate condimentado y horneá 12 minutos a 220 °C.",
+   "Sumá la mozzarella y volvé al horno hasta que se derrita."
+  ],
+  "tip": "Los viernes de pizza, versión con más fibra.",
+  "seasoning": "Sal, orégano, ají molido"
+ },
+ {
+  "id": "arroz_con_pollo",
+  "name": "Arroz con pollo",
+  "kind": "principal",
+  "minutes": 45,
+  "ingredients": [
+   {
+    "id": "arroz",
+    "g": 80
+   },
+   {
+    "id": "pollo_muslo",
+    "g": 150
+   },
+   {
+    "id": "cebolla",
+    "g": 50
+   },
+   {
+    "id": "morron",
+    "g": 40
+   },
+   {
+    "id": "arvejas",
+    "g": 40
+   },
+   {
+    "id": "tomate_triturado",
+    "g": 50
+   },
+   {
+    "id": "aceite_girasol",
+    "g": 5
+   }
+  ],
+  "steps": [
+   "Dorá el pollo en trozos en una olla con el aceite.",
+   "Sumá la cebolla y el morrón picados y rehogá 5 minutos.",
+   "Agregá el arroz, el tomate y el doble del volumen del arroz en agua caliente.",
+   "Cociná tapado a fuego bajo 18 minutos; al final sumá las arvejas."
+  ],
+  "tip": "",
+  "seasoning": "Sal, pimentón, azafrán o cúrcuma"
+ },
+ {
+  "id": "pollo_batatas",
+  "name": "Pollo al horno con batatas y zanahorias",
+  "kind": "principal",
+  "minutes": 60,
+  "ingredients": [
+   {
+    "id": "pollo_muslo",
+    "g": 200
+   },
+   {
+    "id": "batata",
+    "g": 200
+   },
+   {
+    "id": "zanahoria",
+    "g": 100
+   },
+   {
+    "id": "cebolla",
+    "g": 60
+   },
+   {
+    "id": "aceite_girasol",
+    "g": 10
+   }
+  ],
+  "steps": [
+   "Precalentá el horno a 200 °C.",
+   "Cortá batata, zanahoria y cebolla en trozos.",
+   "Poné el pollo y las verduras en una fuente, rociá con aceite y condimentá.",
+   "Horneá 45–50 minutos, dando vuelta a mitad de cocción."
+  ],
+  "tip": "",
+  "seasoning": "Sal, pimentón, romero, ajo"
+ },
+ {
+  "id": "merluza_pure_zapallo",
+  "name": "Merluza al horno con puré de zapallo",
+  "kind": "principal",
+  "minutes": 35,
+  "ingredients": [
+   {
+    "id": "merluza",
+    "g": 180
+   },
+   {
+    "id": "zapallo",
+    "g": 300
+   },
+   {
+    "id": "limon",
+    "g": 20
+   },
+   {
+    "id": "aceite_oliva",
+    "g": 8
+   },
+   {
+    "id": "manteca",
+    "g": 5
+   }
+  ],
+  "steps": [
+   "Poné los filetes en una fuente con aceite, limón y condimentos. Horneá 15 minutos a 200 °C.",
+   "Herví el zapallo pelado en cubos 15 minutos, escurrí y pisalo con la manteca."
+  ],
+  "tip": "",
+  "seasoning": "Sal, pimienta, perejil, nuez moscada"
+ },
+ {
+  "id": "merluza_arroz_chauchas",
+  "name": "Merluza con arroz integral y chauchas",
+  "kind": "principal",
+  "minutes": 45,
+  "ingredients": [
+   {
+    "id": "merluza",
+    "g": 170
+   },
+   {
+    "id": "arroz_integral",
+    "g": 70
+   },
+   {
+    "id": "chaucha",
+    "g": 120
+   },
+   {
+    "id": "limon",
+    "g": 15
+   },
+   {
+    "id": "aceite_girasol",
+    "g": 8
+   }
+  ],
+  "steps": [
+   "Herví el arroz integral 35–40 minutos.",
+   "Herví las chauchas 8 minutos.",
+   "Cociná la merluza a la plancha con el aceite, 3–4 minutos por lado, y rociala con limón."
+  ],
+  "tip": "",
+  "seasoning": "Sal, pimienta, perejil"
+ },
+ {
+  "id": "ensalada_garbanzos_atun",
+  "name": "Ensalada de garbanzos, atún y huevo",
+  "kind": "principal",
+  "minutes": 15,
+  "ingredients": [
+   {
+    "id": "garbanzos",
+    "g": 70
+   },
+   {
+    "id": "atun",
+    "g": 80
+   },
+   {
+    "id": "huevo",
+    "g": 50
+   },
+   {
+    "id": "tomate",
+    "g": 120
+   },
+   {
+    "id": "cebolla",
+    "g": 30
+   },
+   {
+    "id": "lechuga",
+    "g": 50
+   },
+   {
+    "id": "aceite_oliva",
+    "g": 10
+   }
+  ],
+  "steps": [
+   "Remojá los garbanzos de noche y hervilos 1 hora (o cociná varios juntos y guardá).",
+   "Herví el huevo 9 minutos.",
+   "Mezclá todo con la cebolla picada fina y condimentá con el aceite."
+  ],
+  "tip": "Con garbanzos ya cocidos se arma en 10 minutos.",
+  "seasoning": "Sal, limón, comino"
+ },
+ {
+  "id": "hamburguesas_lentejas",
+  "name": "Hamburguesas de lentejas con ensalada",
+  "kind": "principal",
+  "minutes": 45,
+  "ingredients": [
+   {
+    "id": "lentejas",
+    "g": 80
+   },
+   {
+    "id": "avena",
+    "g": 20
+   },
+   {
+    "id": "cebolla",
+    "g": 40
+   },
+   {
+    "id": "zanahoria",
+    "g": 50
+   },
+   {
+    "id": "huevo",
+    "g": 25
+   },
+   {
+    "id": "pan_rallado",
+    "g": 15
+   },
+   {
+    "id": "aceite_girasol",
+    "g": 8
+   },
+   {
+    "id": "lechuga",
+    "g": 50
+   },
+   {
+    "id": "tomate",
+    "g": 100
+   }
+  ],
+  "steps": [
+   "Herví las lentejas remojadas 20 minutos y escurrilas bien.",
+   "Procesá o pisá las lentejas con la cebolla rehogada, la zanahoria rallada, el huevo y la avena.",
+   "Formá hamburguesas, pasalas por pan rallado y cocinalas en sartén aceitada o al horno.",
+   "Serví con la ensalada."
+  ],
+  "tip": "Se congelan crudas muy bien.",
+  "seasoning": "Sal, comino, pimentón, ajo"
+ },
+ {
+  "id": "chili_porotos",
+  "name": "Chili de porotos con arroz",
+  "kind": "principal",
+  "minutes": 40,
+  "ingredients": [
+   {
+    "id": "porotos",
+    "g": 70
+   },
+   {
+    "id": "arroz",
+    "g": 50
+   },
+   {
+    "id": "cebolla",
+    "g": 50
+   },
+   {
+    "id": "morron",
+    "g": 50
+   },
+   {
+    "id": "tomate_triturado",
+    "g": 120
+   },
+   {
+    "id": "choclo_lata",
+    "g": 50
+   },
+   {
+    "id": "aceite_girasol",
+    "g": 8
+   }
+  ],
+  "steps": [
+   "Remojá los porotos de noche y hervilos 50–60 minutos.",
+   "Rehogá cebolla y morrón, sumá el tomate, los porotos y el choclo; cociná 15 minutos.",
+   "Serví con el arroz blanco hervido."
+  ],
+  "tip": "",
+  "seasoning": "Sal, comino, pimentón, ají molido"
+ },
+ {
+  "id": "wraps_pollo",
+  "name": "Wraps de pollo y verduras",
+  "kind": "principal",
+  "minutes": 20,
+  "ingredients": [
+   {
+    "id": "tortillas",
+    "g": 80
+   },
+   {
+    "id": "pollo_pechuga",
+    "g": 100
+   },
+   {
+    "id": "lechuga",
+    "g": 40
+   },
+   {
+    "id": "tomate",
+    "g": 80
+   },
+   {
+    "id": "zanahoria",
+    "g": 50
+   },
+   {
+    "id": "queso_untable",
+    "g": 20
+   },
+   {
+    "id": "palta",
+    "g": 50
+   }
+  ],
+  "steps": [
+   "Cortá el pollo en tiras y cocinalo a la plancha.",
+   "Calentá las tortillas.",
+   "Untá con el queso, poné palta, verduras y pollo y enrollá."
+  ],
+  "tip": "",
+  "seasoning": "Sal, limón, pimentón"
+ },
+ {
+  "id": "bondiola_papas_coleslaw",
+  "name": "Bondiola al horno con papas y ensalada de repollo",
+  "kind": "principal",
+  "minutes": 75,
+  "ingredients": [
+   {
+    "id": "cerdo_bondiola",
+    "g": 160
+   },
+   {
+    "id": "papa",
+    "g": 200
+   },
+   {
+    "id": "repollo",
+    "g": 100
+   },
+   {
+    "id": "zanahoria",
+    "g": 50
+   },
+   {
+    "id": "mayonesa",
+    "g": 15
+   },
+   {
+    "id": "aceite_girasol",
+    "g": 5
+   }
+  ],
+  "steps": [
+   "Condimentá la bondiola y horneala tapada con papel aluminio a 180 °C 50 minutos; destapá y dorá 15 minutos más con las papas en gajos.",
+   "Rallá el repollo y la zanahoria y mezclalos con la mayonesa y unas gotas de limón."
+  ],
+  "tip": "",
+  "seasoning": "Sal, pimentón, ajo, mostaza"
+ },
+ {
+  "id": "polenta_tuco",
+  "name": "Polenta con tuco",
+  "kind": "principal",
+  "minutes": 30,
+  "ingredients": [
+   {
+    "id": "polenta",
+    "g": 70
+   },
+   {
+    "id": "carne_picada",
+    "g": 80
+   },
+   {
+    "id": "tomate_triturado",
+    "g": 120
+   },
+   {
+    "id": "cebolla",
+    "g": 40
+   },
+   {
+    "id": "queso_rallado",
+    "g": 10
+   },
+   {
+    "id": "aceite_girasol",
+    "g": 5
+   }
+  ],
+  "steps": [
+   "Hacé el tuco: rehogá la cebolla, sumá la carne y después el tomate; 20 minutos a fuego bajo.",
+   "Herví ~280 ml de agua con sal por porción, echá la polenta en lluvia y revolvé hasta que espese.",
+   "Serví la polenta con el tuco y el queso."
+  ],
+  "tip": "",
+  "seasoning": "Sal, orégano, laurel"
+ },
+ {
+  "id": "polenta_champinones",
+  "name": "Polenta con salsa blanca de champiñones y espinaca",
+  "kind": "principal",
+  "minutes": 30,
+  "ingredients": [
+   {
+    "id": "polenta",
+    "g": 70
+   },
+   {
+    "id": "champinon",
+    "g": 100
+   },
+   {
+    "id": "espinaca",
+    "g": 100
+   },
+   {
+    "id": "leche",
+    "g": 80
+   },
+   {
+    "id": "harina",
+    "g": 5
+   },
+   {
+    "id": "manteca",
+    "g": 5
+   },
+   {
+    "id": "queso_rallado",
+    "g": 10
+   }
+  ],
+  "steps": [
+   "Saltéa los champiñones en la manteca, sumá la harina y después la leche, revolviendo hasta espesar.",
+   "Agregá la espinaca picada y cociná 3 minutos.",
+   "Hacé la polenta y servila con la salsa y el queso."
+  ],
+  "tip": "",
+  "seasoning": "Sal, pimienta, nuez moscada"
+ },
+ {
+  "id": "empanadas_carne",
+  "name": "Empanadas de carne al horno",
+  "kind": "principal",
+  "minutes": 60,
+  "ingredients": [
+   {
+    "id": "tapa_empanada",
+    "g": 104
+   },
+   {
+    "id": "carne_picada",
+    "g": 100
+   },
+   {
+    "id": "cebolla",
+    "g": 80
+   },
+   {
+    "id": "morron",
+    "g": 30
+   },
+   {
+    "id": "huevo",
+    "g": 25
+   },
+   {
+    "id": "aceite_girasol",
+    "g": 5
+   }
+  ],
+  "steps": [
+   "Rehogá la cebolla y el morrón picados, sumá la carne y cociná 10 minutos.",
+   "Dejá enfriar el relleno y sumá el huevo duro picado.",
+   "Rellená las tapas, repulgá y horneá a 220 °C 15–18 minutos."
+  ],
+  "tip": "4 empanadas por porción.",
+  "seasoning": "Sal, comino, pimentón, ají molido"
+ },
+ {
+  "id": "empanadas_verdura",
+  "name": "Empanadas de acelga y queso",
+  "kind": "principal",
+  "minutes": 50,
+  "ingredients": [
+   {
+    "id": "tapa_empanada",
+    "g": 104
+   },
+   {
+    "id": "acelga",
+    "g": 150
+   },
+   {
+    "id": "cebolla",
+    "g": 50
+   },
+   {
+    "id": "ricota",
+    "g": 50
+   },
+   {
+    "id": "queso_cremoso",
+    "g": 20
+   },
+   {
+    "id": "huevo",
+    "g": 15
+   }
+  ],
+  "steps": [
+   "Cociná la acelga picada y escurrila muy bien.",
+   "Mezclala con la cebolla rehogada, la ricota, el queso y el huevo.",
+   "Rellená, cerrá y horneá a 220 °C 15–18 minutos."
+  ],
+  "tip": "4 empanadas por porción.",
+  "seasoning": "Sal, nuez moscada"
+ },
+ {
+  "id": "revuelto_zapallitos",
+  "name": "Revuelto de zapallitos con arroz",
+  "kind": "principal",
+  "minutes": 25,
+  "ingredients": [
+   {
+    "id": "zapallito",
+    "g": 250
+   },
+   {
+    "id": "huevo",
+    "g": 100
+   },
+   {
+    "id": "cebolla",
+    "g": 50
+   },
+   {
+    "id": "arroz",
+    "g": 60
+   },
+   {
+    "id": "aceite_girasol",
+    "g": 8
+   }
+  ],
+  "steps": [
+   "Herví el arroz.",
+   "Rehogá la cebolla y los zapallitos en cubitos hasta que estén tiernos.",
+   "Sumá los huevos batidos y revolvé hasta que cuajen. Serví con el arroz."
+  ],
+  "tip": "",
+  "seasoning": "Sal, pimienta, perejil"
+ },
+ {
+  "id": "tortilla_papas",
+  "name": "Tortilla de papas con ensalada",
+  "kind": "principal",
+  "minutes": 40,
+  "ingredients": [
+   {
+    "id": "papa",
+    "g": 250
+   },
+   {
+    "id": "huevo",
+    "g": 100
+   },
+   {
+    "id": "cebolla",
+    "g": 60
+   },
+   {
+    "id": "aceite_girasol",
+    "g": 15
+   },
+   {
+    "id": "lechuga",
+    "g": 50
+   },
+   {
+    "id": "tomate",
+    "g": 100
+   }
+  ],
+  "steps": [
+   "Cortá las papas en láminas finas y cocinalas en sartén con el aceite y la cebolla a fuego bajo hasta que estén tiernas.",
+   "Mezclalas con los huevos batidos.",
+   "Cociná en sartén 5 minutos por lado (dala vuelta con un plato).",
+   "Acompañá con la ensalada."
+  ],
+  "tip": "",
+  "seasoning": "Sal"
+ },
+ {
+  "id": "albondigas_arroz",
+  "name": "Albóndigas en salsa con arroz",
+  "kind": "principal",
+  "minutes": 45,
+  "ingredients": [
+   {
+    "id": "carne_picada",
+    "g": 120
+   },
+   {
+    "id": "pan_rallado",
+    "g": 15
+   },
+   {
+    "id": "huevo",
+    "g": 15
+   },
+   {
+    "id": "cebolla",
+    "g": 40
+   },
+   {
+    "id": "tomate_triturado",
+    "g": 120
+   },
+   {
+    "id": "arroz",
+    "g": 70
+   }
+  ],
+  "steps": [
+   "Mezclá la carne con el pan rallado, el huevo y condimentos; formá bolitas.",
+   "Rehogá la cebolla, sumá el tomate y cociná las albóndigas en la salsa 20 minutos tapado.",
+   "Serví con arroz blanco."
+  ],
+  "tip": "",
+  "seasoning": "Sal, ajo, perejil, orégano"
+ },
+ {
+  "id": "berenjenas_napolitana",
+  "name": "Berenjenas a la napolitana",
+  "kind": "principal",
+  "minutes": 45,
+  "ingredients": [
+   {
+    "id": "berenjena",
+    "g": 250
+   },
+   {
+    "id": "huevo",
+    "g": 25
+   },
+   {
+    "id": "pan_rallado",
+    "g": 25
+   },
+   {
+    "id": "tomate_triturado",
+    "g": 80
+   },
+   {
+    "id": "mozzarella",
+    "g": 50
+   },
+   {
+    "id": "aceite_girasol",
+    "g": 10
+   },
+   {
+    "id": "pan_frances",
+    "g": 40
+   }
+  ],
+  "steps": [
+   "Cortá las berenjenas en rodajas de 1 cm, pasalas por huevo y pan rallado.",
+   "Horneá en placa aceitada a 200 °C, 10 minutos por lado.",
+   "Cubrí con tomate y mozzarella y gratiná 5 minutos. Acompañá con pan."
+  ],
+  "tip": "",
+  "seasoning": "Sal, orégano"
+ },
+ {
+  "id": "ensalada_arroz_remolacha",
+  "name": "Ensalada de arroz integral, remolacha y huevo",
+  "kind": "principal",
+  "minutes": 45,
+  "ingredients": [
+   {
+    "id": "arroz_integral",
+    "g": 70
+   },
+   {
+    "id": "remolacha",
+    "g": 150
+   },
+   {
+    "id": "huevo",
+    "g": 50
+   },
+   {
+    "id": "zanahoria",
+    "g": 80
+   },
+   {
+    "id": "choclo_lata",
+    "g": 50
+   },
+   {
+    "id": "aceite_oliva",
+    "g": 10
+   }
+  ],
+  "steps": [
+   "Herví el arroz integral 35–40 minutos y la remolacha 40 minutos (o usá todo cocido de antes).",
+   "Herví el huevo 9 minutos.",
+   "Mezclá todo con la zanahoria rallada y el choclo y condimentá."
+  ],
+  "tip": "",
+  "seasoning": "Sal, limón"
+ },
+ {
+  "id": "sopa_zapallo",
+  "name": "Sopa crema de zapallo con tostadas y huevo",
+  "kind": "principal",
+  "minutes": 35,
+  "ingredients": [
+   {
+    "id": "zapallo",
+    "g": 300
+   },
+   {
+    "id": "cebolla",
+    "g": 50
+   },
+   {
+    "id": "leche",
+    "g": 100
+   },
+   {
+    "id": "pan_integral",
+    "g": 54
+   },
+   {
+    "id": "huevo",
+    "g": 50
+   },
+   {
+    "id": "aceite_girasol",
+    "g": 5
+   }
+  ],
+  "steps": [
+   "Rehogá la cebolla, sumá el zapallo en cubos y cubrí con agua. Cociná 20 minutos.",
+   "Procesá con la leche hasta que quede cremosa.",
+   "Serví con las tostadas y el huevo duro o poché."
+  ],
+  "tip": "",
+  "seasoning": "Sal, nuez moscada, pimienta"
+ },
+ {
+  "id": "guiso_garbanzos",
+  "name": "Guiso de garbanzos con espinaca",
+  "kind": "principal",
+  "minutes": 50,
+  "ingredients": [
+   {
+    "id": "garbanzos",
+    "g": 80
+   },
+   {
+    "id": "espinaca",
+    "g": 100
+   },
+   {
+    "id": "papa",
+    "g": 100
+   },
+   {
+    "id": "cebolla",
+    "g": 50
+   },
+   {
+    "id": "morron",
+    "g": 30
+   },
+   {
+    "id": "tomate_triturado",
+    "g": 100
+   },
+   {
+    "id": "aceite_girasol",
+    "g": 8
+   }
+  ],
+  "steps": [
+   "Remojá los garbanzos de noche y hervilos 1 hora.",
+   "Rehogá cebolla y morrón, sumá tomate, papa en cubos y los garbanzos; cubrí con agua.",
+   "Cociná 20 minutos y al final sumá la espinaca picada."
+  ],
+  "tip": "",
+  "seasoning": "Sal, comino, pimentón"
+ },
+ {
+  "id": "fideos_atun",
+  "name": "Fideos con atún y tomate",
+  "kind": "principal",
+  "minutes": 20,
+  "ingredients": [
+   {
+    "id": "fideos",
+    "g": 100
+   },
+   {
+    "id": "atun",
+    "g": 80
+   },
+   {
+    "id": "tomate_triturado",
+    "g": 100
+   },
+   {
+    "id": "ajo",
+    "g": 5
+   },
+   {
+    "id": "aceite_oliva",
+    "g": 8
+   }
+  ],
+  "steps": [
+   "Dorá el ajo en el aceite, sumá el tomate y cociná 8 minutos.",
+   "Agregá el atún escurrido.",
+   "Herví los fideos y mezclalos con la salsa."
+  ],
+  "tip": "",
+  "seasoning": "Sal, orégano, ají molido"
+ },
+ {
+  "id": "salteado_pollo_arroz",
+  "name": "Salteado de pollo y verduras con arroz",
+  "kind": "principal",
+  "minutes": 30,
+  "ingredients": [
+   {
+    "id": "pollo_pechuga",
+    "g": 130
+   },
+   {
+    "id": "morron",
+    "g": 60
+   },
+   {
+    "id": "zanahoria",
+    "g": 60
+   },
+   {
+    "id": "zapallito",
+    "g": 100
+   },
+   {
+    "id": "cebolla",
+    "g": 50
+   },
+   {
+    "id": "arroz",
+    "g": 70
+   },
+   {
+    "id": "aceite_girasol",
+    "g": 8
+   }
+  ],
+  "steps": [
+   "Herví el arroz.",
+   "Cortá todo en tiras. Saltá el pollo a fuego fuerte con el aceite y sacalo.",
+   "Saltá las verduras 5 minutos, volvé a sumar el pollo y condimentá."
+  ],
+  "tip": "Si tenés salsa de soja, un chorrito le queda bárbaro.",
+  "seasoning": "Sal, jengibre, ajo"
+ },
+ {
+  "id": "roast_beef_papas_zapallo",
+  "name": "Carne al horno con papas y calabaza",
+  "kind": "principal",
+  "minutes": 70,
+  "ingredients": [
+   {
+    "id": "carne_guiso",
+    "g": 170
+   },
+   {
+    "id": "papa",
+    "g": 150
+   },
+   {
+    "id": "zapallo",
+    "g": 150
+   },
+   {
+    "id": "cebolla",
+    "g": 50
+   },
+   {
+    "id": "aceite_girasol",
+    "g": 8
+   }
+  ],
+  "steps": [
+   "Condimentá la carne y ponela en una fuente con las verduras en trozos.",
+   "Rociá con aceite y horneá a 190 °C 50–60 minutos, dando vuelta a mitad."
+  ],
+  "tip": "",
+  "seasoning": "Sal, pimienta, ajo, romero"
+ },
+ {
+  "id": "ensalada_completa_pollo",
+  "name": "Ensalada completa con pollo",
+  "kind": "principal",
+  "minutes": 20,
+  "ingredients": [
+   {
+    "id": "pollo_pechuga",
+    "g": 120
+   },
+   {
+    "id": "lechuga",
+    "g": 60
+   },
+   {
+    "id": "tomate",
+    "g": 120
+   },
+   {
+    "id": "zanahoria",
+    "g": 60
+   },
+   {
+    "id": "choclo_lata",
+    "g": 60
+   },
+   {
+    "id": "huevo",
+    "g": 50
+   },
+   {
+    "id": "aceite_oliva",
+    "g": 10
+   },
+   {
+    "id": "pan_integral",
+    "g": 27
+   }
+  ],
+  "steps": [
+   "Cociná el pollo a la plancha y cortalo en tiras.",
+   "Herví el huevo.",
+   "Mezclá todas las verduras, sumá pollo y huevo y condimentá. Acompañá con una rebanada de pan."
+  ],
+  "tip": "",
+  "seasoning": "Sal, limón"
+ },
+ {
+  "id": "guiso_porotos_bondiola",
+  "name": "Guiso de porotos con bondiola",
+  "kind": "principal",
+  "minutes": 75,
+  "ingredients": [
+   {
+    "id": "porotos_alubia",
+    "g": 70
+   },
+   {
+    "id": "cerdo_bondiola",
+    "g": 50
+   },
+   {
+    "id": "zapallo",
+    "g": 100
+   },
+   {
+    "id": "cebolla",
+    "g": 50
+   },
+   {
+    "id": "morron",
+    "g": 30
+   },
+   {
+    "id": "tomate_triturado",
+    "g": 80
+   },
+   {
+    "id": "arroz",
+    "g": 25
+   },
+   {
+    "id": "aceite_girasol",
+    "g": 5
+   }
+  ],
+  "steps": [
+   "Remojá los porotos de noche y hervilos 50 minutos.",
+   "Dorá la bondiola en cubos, sumá cebolla y morrón, después el tomate, el zapallo, el arroz y los porotos.",
+   "Cubrí con agua y cociná 25 minutos a fuego bajo."
+  ],
+  "tip": "",
+  "seasoning": "Sal, pimentón, comino, laurel"
+ },
+ {
+  "id": "pastel_papa",
+  "name": "Pastel de papa",
+  "kind": "principal",
+  "minutes": 60,
+  "ingredients": [
+   {
+    "id": "carne_picada",
+    "g": 120
+   },
+   {
+    "id": "papa",
+    "g": 250
+   },
+   {
+    "id": "cebolla",
+    "g": 60
+   },
+   {
+    "id": "huevo",
+    "g": 25
+   },
+   {
+    "id": "leche",
+    "g": 40
+   },
+   {
+    "id": "manteca",
+    "g": 5
+   },
+   {
+    "id": "queso_rallado",
+    "g": 5
+   },
+   {
+    "id": "aceite_girasol",
+    "g": 5
+   }
+  ],
+  "steps": [
+   "Hacé un puré con las papas, la leche y la manteca.",
+   "Rehogá la cebolla, sumá la carne y cociná 10 minutos; sumá el huevo duro picado.",
+   "En una fuente poné la carne, cubrí con el puré y el queso y gratiná 15 minutos a 200 °C."
+  ],
+  "tip": "",
+  "seasoning": "Sal, comino, pimentón, nuez moscada"
+ },
+ {
+  "id": "noquis_tuco",
+  "name": "Ñoquis de papa con salsa de tomate",
+  "kind": "principal",
+  "minutes": 60,
+  "ingredients": [
+   {
+    "id": "papa",
+    "g": 200
+   },
+   {
+    "id": "harina",
+    "g": 60
+   },
+   {
+    "id": "huevo",
+    "g": 15
+   },
+   {
+    "id": "tomate_triturado",
+    "g": 100
+   },
+   {
+    "id": "queso_rallado",
+    "g": 10
+   },
+   {
+    "id": "aceite_oliva",
+    "g": 5
+   }
+  ],
+  "steps": [
+   "Herví las papas con cáscara, pelalas y hacé un puré.",
+   "Sumá el huevo y la harina de a poco hasta tener una masa que no se pegue.",
+   "Hacé cilindros, cortá los ñoquis y hervilos hasta que suban.",
+   "Servilos con la salsa de tomate y el queso."
+  ],
+  "tip": "Para el 29.",
+  "seasoning": "Sal, nuez moscada, albahaca"
+ },
+ {
+  "id": "sandwich_atun",
+  "name": "Sándwich integral de atún, huevo y tomate",
+  "kind": "principal",
+  "minutes": 15,
+  "ingredients": [
+   {
+    "id": "pan_integral",
+    "g": 81
+   },
+   {
+    "id": "atun",
+    "g": 60
+   },
+   {
+    "id": "huevo",
+    "g": 50
+   },
+   {
+    "id": "tomate",
+    "g": 80
+   },
+   {
+    "id": "lechuga",
+    "g": 30
+   },
+   {
+    "id": "mayonesa",
+    "g": 10
+   }
+  ],
+  "steps": [
+   "Herví el huevo.",
+   "Mezclá el atún con la mayonesa.",
+   "Armá el sándwich con todo."
+  ],
+  "tip": "Ideal para llevar.",
+  "seasoning": ""
+ },
+ {
+  "id": "burritos_porotos",
+  "name": "Burritos de porotos negros",
+  "kind": "principal",
+  "minutes": 25,
+  "ingredients": [
+   {
+    "id": "tortillas",
+    "g": 80
+   },
+   {
+    "id": "porotos",
+    "g": 50
+   },
+   {
+    "id": "choclo_lata",
+    "g": 40
+   },
+   {
+    "id": "tomate",
+    "g": 80
+   },
+   {
+    "id": "palta",
+    "g": 50
+   },
+   {
+    "id": "queso_cremoso",
+    "g": 30
+   },
+   {
+    "id": "cebolla",
+    "g": 30
+   }
+  ],
+  "steps": [
+   "Usá porotos ya hervidos (o hervilos 1 hora tras remojarlos).",
+   "Saltá la cebolla con los porotos y el choclo, aplastando un poco.",
+   "Rellená las tortillas con eso, tomate, palta y queso; doralas en sartén."
+  ],
+  "tip": "",
+  "seasoning": "Sal, comino, ají molido"
+ },
+ {
+  "id": "pollo_limon_ensalada_arroz",
+  "name": "Pollo al limón con arroz y ensalada de repollo",
+  "kind": "principal",
+  "minutes": 35,
+  "ingredients": [
+   {
+    "id": "pollo_pechuga",
+    "g": 140
+   },
+   {
+    "id": "limon",
+    "g": 30
+   },
+   {
+    "id": "arroz",
+    "g": 60
+   },
+   {
+    "id": "repollo",
+    "g": 100
+   },
+   {
+    "id": "zanahoria",
+    "g": 60
+   },
+   {
+    "id": "aceite_oliva",
+    "g": 10
+   }
+  ],
+  "steps": [
+   "Marinalo el pollo con el jugo de limón y ajo 15 minutos y cocinalo a la plancha.",
+   "Herví el arroz.",
+   "Rallá repollo y zanahoria y condimentá con aceite y limón."
+  ],
+  "tip": "",
+  "seasoning": "Sal, ajo, pimienta"
+ },
+ {
+  "id": "fideos_ricota_espinaca",
+  "name": "Fideos con ricota y espinaca",
+  "kind": "principal",
+  "minutes": 20,
+  "ingredients": [
+   {
+    "id": "fideos",
+    "g": 100
+   },
+   {
+    "id": "ricota",
+    "g": 80
+   },
+   {
+    "id": "espinaca",
+    "g": 120
+   },
+   {
+    "id": "queso_rallado",
+    "g": 10
+   },
+   {
+    "id": "aceite_oliva",
+    "g": 5
+   }
+  ],
+  "steps": [
+   "Herví los fideos.",
+   "Cociná la espinaca picada 3 minutos en una sartén con el aceite.",
+   "Mezclá la ricota con un poco del agua de cocción, sumá la espinaca y los fideos."
+  ],
+  "tip": "",
+  "seasoning": "Sal, pimienta, nuez moscada"
+ },
+ {
+  "id": "merluza_ensalada_papas",
+  "name": "Filet de merluza a la plancha con papas y ensalada",
+  "kind": "principal",
+  "minutes": 30,
+  "ingredients": [
+   {
+    "id": "merluza",
+    "g": 170
+   },
+   {
+    "id": "papa",
+    "g": 200
+   },
+   {
+    "id": "tomate",
+    "g": 100
+   },
+   {
+    "id": "lechuga",
+    "g": 50
+   },
+   {
+    "id": "aceite_girasol",
+    "g": 8
+   },
+   {
+    "id": "limon",
+    "g": 15
+   }
+  ],
+  "steps": [
+   "Herví las papas en cubos 15 minutos (o doralas al horno).",
+   "Cociná la merluza a la plancha 3–4 minutos por lado.",
+   "Serví con la ensalada y limón."
+  ],
+  "tip": "",
+  "seasoning": "Sal, perejil, pimienta"
+ },
+ {
+  "id": "huevos_arroz_porotos",
+  "name": "Arroz con porotos y huevo frito",
+  "kind": "principal",
+  "minutes": 25,
+  "ingredients": [
+   {
+    "id": "arroz",
+    "g": 70
+   },
+   {
+    "id": "porotos",
+    "g": 50
+   },
+   {
+    "id": "huevo",
+    "g": 100
+   },
+   {
+    "id": "cebolla",
+    "g": 40
+   },
+   {
+    "id": "tomate",
+    "g": 100
+   },
+   {
+    "id": "aceite_girasol",
+    "g": 8
+   }
+  ],
+  "steps": [
+   "Usá porotos hervidos. Saltá la cebolla con los porotos y el arroz hervido.",
+   "Freí o hacé a la plancha los huevos.",
+   "Serví con tomate en rodajas."
+  ],
+  "tip": "Plato barato y completo.",
+  "seasoning": "Sal, comino"
+ }
+]

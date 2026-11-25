@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Changuito</title>
+<meta name="description" content="Plan de comidas semanal con objetivos de calorías, proteína y fibra, y la compra más barata en 7 supers.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛒</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">🛒 Changuito</div>
+  <nav id="tabs">
+    <button data-tab="semana">Semana</button>
+    <button data-tab="compras">Compras</button>
+    <button data-tab="coto">Carrito Coto</button>
+    <button data-tab="recetas">Recetas</button>
+    <button data-tab="perfil">Perfil</button>
+  </nav>
+</header>
+<main id="view"><p class="muted">Cargando…</p></main>
+<div id="modal" class="modal" hidden><div class="sheet" role="dialog" aria-modal="true"><div id="modal-body"></div></div></div>
+<div id="toast" class="toast" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

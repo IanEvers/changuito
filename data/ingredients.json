@@ -1,0 +1,3315 @@
+[
+ {
+  "id": "pollo_pechuga",
+  "name": "Pechuga de pollo",
+  "aisle": "Carnes y pescados",
+  "fdc": 171077,
+  "fdcDesc": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+  "per100": {
+   "kcal": 120.0,
+   "p": 22.5,
+   "c": 0.0,
+   "f": 2.62,
+   "fib": 0.0
+  },
+  "shop": {
+   "q": [
+    "pechuga de pollo",
+    "suprema de pollo"
+   ],
+   "must": [],
+   "anyOf": [
+    "pechuga",
+    "suprema"
+   ],
+   "not": [
+    "rebozad",
+    "empanad",
+    "nugget",
+    "medallon",
+    "hamburgues",
+    "feta",
+    "fiambre",
+    "cocid",
+    "ahumad",
+    "patita",
+    "suprema rellena",
+    "jamon",
+    "pavo",
+    "granja del sol",
+    "espinaca",
+    "queso",
+    "relleno",
+    "al verdeo",
+    "4 u",
+    "x 4"
+   ],
+   "base": "kg"
+  },
+  "tags": [
+   "carne"
+  ]
+ },
+ {
+  "id": "pollo_muslo",
+  "name": "Pata muslo de pollo",
+  "aisle": "Carnes y pescados",
+  "fdc": 173627,
+  "fdcDesc": "Chicken, broilers or fryers, dark meat, thigh, meat only, raw",
+  "per100": {
+   "kcal": 121.0,
+   "p": 19.66,
+   "c": 0.0,
+   "f": 4.12,
+   "fib": 0.0
+  },
+  "shop": {
+   "q": [
+    "pata muslo pollo",
+    "muslo de pollo"
+   ],
+   "must": [
+    "muslo"
+   ],
+   "anyOf": [],
+   "not": [
+    "rebozad",
+    "nugget",
+    "hamburgues",
+    "cocid",
+    "alimento"
+   ],
+   "base": "kg"
+  },
+  "tags": [
+   "carne"
+  ]
+ },
+ {
+  "id": "carne_picada",
+  "name": "Carne picada común",
+  "aisle": "Carnes y pescados",
+  "fdc": 174036,
+  "fdcDesc": "Beef, ground, 80% lean meat / 20% fat, raw",
+  "per100": {
+   "kcal": 254.0,
+   "p": 17.17,
+   "c": 0.0,
+   "f": 20.0,
+   "fib": 0.0
+  },
+  "shop": {
+   "q": [
+    "carne picada",
+    "picada comun"
+   ],
+   "must": [
+    "picada"
+   ],
+   "anyOf": [],
+   "not": [
+    "especial",
+    "premium",
+    "magra",
+    "cerdo",
+    "pollo",
+    "soja",
+    "hamburgues",
+    "congelad",
+    "albondig",
+    "pacu"
+   ],
+   "base": "kg"
+  },
+  "tags": [
+   "carne"
+  ]
+ },
+ {
+  "id": "carne_nalga",
+  "name": "Nalga (para milanesas)",
+  "aisle": "Carnes y pescados",
+  "fdc": 171747,
+  "fdcDesc": "Beef, round, eye of round roast, boneless, separable lean and fat, trimmed to 0\" fat, select, raw",
+  "per100": {
+   "kcal": 120.0,
+   "p": 23.28,
+   "c": 0.0,
+   "f": 3.0,
+   "fib": 0.0
+  },
+  "shop": {
+   "q": [
+    "nalga"
+   ],
+   "must": [
+    "nalga"
+   ],
+   "anyOf": [],
+   "not": [
+    "rebozad",
+    "empanad",
+    "milanesa de",
+    "hamburgues",
+    "cerdo",
+    "pollo",
+    "congelad",
+    "feta",
+    "milanesa"
+   ],
+   "base": "kg"
+  },
+  "tags": [
+   "carne"
+  ]
+ },
+ {
+  "id": "carne_guiso",
+  "name": "Carne para guiso (roast beef / paleta)",
+  "aisle": "Carnes y pescados",
+  "fdc": 171206,
+  "fdcDesc": "Beef, chuck for stew, separable lean and fat, all grades, raw",
+  "per100": {
+   "kcal": 128.0,
+   "p": 21.75,
+   "c": 0.16,
+   "f": 4.48,
+   "fib": 0.0
+  },
+  "shop": {
+   "q": [
+    "roast beef",
+    "carne para guiso",
+    "paleta vacuna"
+   ],
+   "must": [],
+   "anyOf": [
+    "roast beef",
+    "paleta",
+    "carnaza",
+    "cuadrada",
+    "bola de lomo",
+    "carne para guiso"
+   ],
+   "not": [
+    "cerdo",
+    "pollo",
+    "fiambre",
+    "feta",
+    "cocid",
+    "empanada",
+    "picada",
+    "cerdo",
+    "pollo"
+   ],
+   "base": "kg",
+   "lead": 1
+  },
+  "note": "USDA 'chuck for stew'.",
+  "tags": [
+   "carne"
+  ]
+ },
+ {
+  "id": "cerdo_bondiola",
+  "name": "Bondiola de cerdo",
+  "aisle": "Carnes y pescados",
+  "fdc": 167849,
+  "fdcDesc": "Pork, fresh, shoulder, (Boston butt), blade (steaks), separable lean and fat, raw",
+  "per100": {
+   "kcal": 186.0,
+   "p": 17.42,
+   "c": 0.0,
+   "f": 12.36,
+   "fib": 0.0
+  },
+  "shop": {
+   "q": [
+    "bondiola de cerdo"
+   ],
+   "must": [
+    "bondiola"
+   ],
+   "anyOf": [],
+   "not": [
+    "feta",
+    "fiambre",
+    "curad",
+    "ahumad",
+    "cocid",
+    "x 100",
+    "snack",
+    "x2",
+    "200g",
+    "cagnoli"
+   ],
+   "base": "kg"
+  },
+  "tags": [
+   "carne",
+   "cerdo"
+  ]
+ },
+ {
+  "id": "merluza",
+  "name": "Filet de merluza",
+  "aisle": "Carnes y pescados",
+  "fdc": 173713,
+  "fdcDesc": "Fish, whiting, mixed species, raw",
+  "per100": {
+   "kcal": 90.0,
+   "p": 18.31,
+   "c": 0.0,
+   "f": 1.31,
+   "fib": 0.0
+  },
+  "shop": {
+   "q": [
+    "filet de merluza"
+   ],
+   "must": [
+    "merluza"
+   ],
+   "anyOf": [],
+   "not": [
+    "rebozad",
+    "empanad",
+    "bocad",
+    "medallon",
+    "hamburgues",
+    "nugget",
+    "pan",
+    "rebozado",
+    "croc",
+    "hierbas",
+    "grangys",
+    "limon",
+    "pimienta"
+   ],
+   "base": "kg"
+  },
+  "note": "USDA 'whiting' (merluza pequeña, mismo género que la merluza).",
+  "tags": [
+   "pescado"
+  ]
+ },
+ {
+  "id": "atun",
+  "name": "Atún al natural (lata)",
+  "aisle": "Almacén",
+  "fdc": 173709,
+  "fdcDesc": "Fish, tuna, light, canned in water, drained solids (Includes foods for USDA's Food Distribution Program)",
+  "per100": {
+   "kcal": 86.0,
+   "p": 19.44,
+   "c": 0.0,
+   "f": 0.96,
+   "fib": 0.0
+  },
+  "shop": {
+   "q": [
+    "atun al natural"
+   ],
+   "must": [
+    "atun"
+   ],
+   "anyOf": [
+    "natural",
+    "agua"
+   ],
+   "not": [
+    "aceite",
+    "salsa",
+    "ensalada",
+    "pate",
+    "lomitos en aceite"
+   ],
+   "base": "kg"
+  },
+  "unitG": 120,
+  "unitName": "lata",
+  "tags": [
+   "pescado"
+  ]
+ },
+ {
+  "id": "huevo",
+  "name": "Huevos",
+  "aisle": "Lácteos y huevos",
+  "fdc": 171287,
+  "fdcDesc": "Egg, whole, raw, fresh",
+  "per100": {
+   "kcal": 143.0,
+   "p": 12.56,
+   "c": 0.72,
+   "f": 9.51,
+   "fib": 0.0
+  },
+  "shop": {
+   "q": [
+    "huevos",
+    "huevo blanco"
+   ],
+   "must": [
+    "huevo"
+   ],
+   "anyOf": [],
+   "not": [
+    "pascua",
+    "chocolate",
+    "codorniz",
+    "liquid",
+    "polvo",
+    "kinder",
+    "fideo",
+    "tallarin",
+    "pasta",
+    "al huevo",
+    "con huevo",
+    "clara"
+   ],
+   "base": "u"
+  },
+  "unitG": 50,
+  "unitName": "u",
+  "tags": [
+   "huevo"
+  ]
+ },
+ {
+  "id": "leche",
+  "name": "Leche",
+  "aisle": "Lácteos y huevos",
+  "fdc": 171267,
+  "fdcDesc": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",
+  "per100": {
+   "kcal": 50.0,
+   "p": 3.3,
+   "c": 4.8,
+   "f": 1.98,
+   "fib": 0.0
+  },
+  "shop": {
+   "q": [
+    "leche entera"
+   ],
+   "must": [
+    "leche"
+   ],
+   "anyOf": [],
+   "not": [
+    "dulce",
+    "polvo",
+    "condensad",
+    "chocolat",
+    "cafe",
+    "avena",
+    "almendra",
+    "coco",
+    "soja",
+    "sin lactosa",
+    "bebida",
+    "postre",
+    "flan",
+    "fermentad",
+    "cultivad",
+    "maizena",
+    "arroz",
+    "infantil",
+    "nutri",
+    "crecimiento",
+    "x 6",
+    "pack"
+   ],
+   "base": "l"
+  },
+  "dens": 1.03,
+  "tags": [
+   "lactosa"
+  ]
+ },
+ {
+  "id": "yogur",
+  "name": "Yogur natural",
+  "aisle": "Lácteos y huevos",
+  "fdc": 171284,
+  "fdcDesc": "Yogurt, plain, whole milk",
+  "per100": {
+   "kcal": 61.0,
+   "p": 3.47,
+   "c": 4.66,
+   "f": 3.25,
+   "fib": 0.0
+  },
+  "shop": {
+   "q": [
+    "yogur natural"
+   ],
+   "must": [
+    "yog"
+   ],
+   "anyOf": [
+    "natural",
+    "entero"
+   ],
+   "not": [
+    "frutilla",
+    "vainilla",
+    "durazno",
+    "cereal",
+    "bebible",
+    "griego",
+    "colchon",
+    "proteic"
+   ],
+   "base": "kg"
+  },
+  "dens": 1.0,
+  "tags": [
+   "lactosa"
+  ]
+ },
+ {
+  "id": "queso_cremoso",
+  "name": "Queso cremoso",
+  "aisle": "Lácteos y huevos",
+  "fdc": 170845,
+  "fdcDesc": "Cheese, mozzarella, whole milk",
+  "per100": {
+   "kcal": 299.0,
+   "p": 22.17,
+   "c": 2.4,
+   "f": 22.14,
+   "fib": 0.0
+  },
+  "shop": {
+   "q": [
+    "queso cremoso"
+   ],
+   "must": [
+    "cremoso"
+   ],
+   "anyOf": [],
+   "not": [
+    "untable",
+    "rallado",
+    "light",
+    "finlandia",
+    "feta",
+    "sandwich"
+   ],
+   "base": "kg"
+  },
+  "note": "Aproximado con mozzarella entera.",
+  "tags": [
+   "lactosa"
+  ]
+ },
+ {
+  "id": "mozzarella",
+  "name": "Mozzarella",
+  "aisle": "Lácteos y huevos",
+  "fdc": 170847,
+  "fdcDesc": "Cheese, mozzarella, part skim milk",
+  "per100": {
+   "kcal": 254.0,
+   "p": 24.26,
+   "c": 2.77,
+   "f": 15.92,
+   "fib": 0.0
+  },
+  "shop": {
+   "q": [
+    "mozzarella",
+    "muzzarella"
+   ],
+   "must": [],
+   "anyOf": [
+    "mozzarella",
+    "muzzarella",
+    "muzarella",
+    "mozarella"
+   ],
+   "not": [
+    "rallad",
+    "feta",
+    "palito",
+    "bocad",
+    "pizza",
+    "bastones",
+    "rebozad",
+    "x 100",
+    "vegan",
+    "sin lactosa"
+   ],
+   "base": "kg"
+  },
+  "tags": [
+   "lactosa"
+  ]
+ },
+ {
+  "id": "queso_rallado",
+  "name": "Queso rallado",
+  "aisle": "Lácteos y huevos",
+  "fdc": 171247,
+  "fdcDesc": "Cheese, parmesan, grated",
+  "per100": {
+   "kcal": 420.0,
+   "p": 28.42,
+   "c": 13.91,
+   "f": 27.84,
+   "fib": 0.0
+  },
+  "shop": {
+   "q": [
+    "queso rallado"
+   ],
+   "must": [
+    "rallado"
+   ],
+   "anyOf": [],
+   "not": [
+    "pan",
+    "fideo",
+    "sobre x 20",
+    "lactosa",
+    "aderezo",
+    "a base de",
+    "vegan",
+    "deshidrat",
+    "procesado"
+   ],
+   "base": "kg"
+  },
+  "tags": [
+   "lactosa"
+  ]
+ },
+ {
+  "id": "ricota",
+  "name": "Ricota",
+  "aisle": "Lácteos y huevos",
+  "fdc": 170851,
+  "fdcDesc": "Cheese, ricotta, whole milk",
+  "per100": {
+   "kcal": 150.0,
+   "p": 7.54,
+   "c": 7.27,
+   "f": 10.18,
+   "fib": 0.0
+  },
+  "shop": {
+   "q": [
+    "ricota"
+   ],
+   "must": [
+    "ricot"
+   ],
+   "anyOf": [],
+   "not": [
+    "sorrent",
+    "raviol",
+    "canel",
+    "tarta",
+    "postre",
+    "agnolott",
+    "panzott",
+    "capellet"
+   ],
+   "base": "kg"
+  },
+  "tags": [
+   "lactosa"
+  ]
+ },
+ {
+  "id": "queso_untable",
+  "name": "Queso untable",
+  "aisle": "Lácteos y huevos",
+  "fdc": 173418,
+  "fdcDesc": "Cheese, cream",
+  "per100": {
+   "kcal": 350.0,
+   "p": 6.15,
+   "c": 5.52,
+   "f": 34.44,
+   "fib": 0.0
+  },
+  "shop": {
+   "q": [
+    "queso crema untable"
+   ],
+   "must": [
+    "queso"
+   ],
+   "anyOf": [
+    "untable",
+    "crema"
+   ],
+   "not": [
+    "light",
+    "sabor",
+    "finas hierbas",
+    "roquefort",
+    "ajo",
+    "cheddar",
+    "azul",
+    "salmon",
+    "jamon",
+    "light"
+   ],
+   "base": "kg"
+  },
+  "tags": [
+   "lactosa"
+  ]
+ },
+ {
+  "id": "manteca",
+  "name": "Manteca",
+  "aisle": "Lácteos y huevos",
+  "fdc": 173410,
+  "fdcDesc": "Butter, salted",
+  "per100": {
+   "kcal": 717.0,
+   "p": 0.85,
+   "c": 0.06,
+   "f": 81.11,
+   "fib": 0.0
+  },
+  "shop": {
+   "q": [
+    "manteca"
+   ],
+   "must": [
+    "manteca"
+   ],
+   "anyOf": [],
+   "not": [
+    "mani",
+    "cacao",
+    "karite",
+    "pan",
+    "galleti",
+    "bizcocho",
+    "con sal",
+    "light",
+    "untable",
+    "x 100",
+    "pochoclo",
+    "figacita",
+    "sabor"
+   ],
+   "base": "kg"
+  },
+  "tags": [
+   "lactosa"
+  ]
+ },
+ {
+  "id": "jamon",
+  "name": "Jamón cocido",
+  "aisle": "Lácteos y huevos",
+  "fdc": 173864,
+  "fdcDesc": "Ham, sliced, regular (approximately 11% fat)",
+  "per100": {
+   "kcal": 164.0,
+   "p": 16.6,
+   "c": 3.63,
+   "f": 8.8,
+   "fib": 1.3
+  },
+  "shop": {
+   "q": [
+    "jamon cocido"
+   ],
+   "must": [
+    "jamon"
+   ],
+   "anyOf": [
+    "cocido"
+   ],
+   "not": [
+    "crudo",
+    "bocad",
+    "pizza",
+    "sandwich",
+    "empanad",
+    "tarta",
+    "queso y",
+    "y queso",
+    "salchichon",
+    "panzott"
+   ],
+   "base": "kg"
+  },
+  "tags": [
+   "carne",
+   "cerdo"
+  ]
+ },
+ {
+  "id": "arroz",
+  "name": "Arroz largo fino",
+  "aisle": "Almacén",
+  "fdc": 169756,
+  "fdcDesc": "Rice, white, long-grain, regular, raw, unenriched",
+  "per100": {
+   "kcal": 365.0,
+   "p": 7.13,
+   "c": 79.95,
+   "f": 0.66,
+   "fib": 1.3
+  },
+  "shop": {
+   "q": [
+    "arroz largo fino"
+   ],
+   "must": [
+    "arroz"
+   ],
+   "anyOf": [
+    "largo",
+    "fino"
+   ],
+   "not": [
+    "integral",
+    "yaman",
+    "galleta",
+    "preparad",
+    "risotto",
+    "con ",
+    "listo",
+    "sabor",
+    "harina",
+    "leche",
+    "parbo",
+    "gallet",
+    "bebida",
+    "doble carolina",
+    "sushi",
+    "x 5"
+   ],
+   "base": "kg"
+  },
+  "tags": []
+ },
+ {
+  "id": "arroz_integral",
+  "name": "Arroz integral",
+  "aisle": "Almacén",
+  "fdc": 169703,
+  "fdcDesc": "Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)",
+  "per100": {
+   "kcal": 367.0,
+   "p": 7.54,
+   "c": 76.25,
+   "f": 3.2,
+   "fib": 3.6
+  },
+  "shop": {
+   "q": [
+    "arroz integral"
+   ],
+   "must": [
+    "arroz",
+    "integral"
+   ],
+   "anyOf": [],
+   "not": [
+    "galleta",
+    "preparad",
+    "listo",
+    "sabor",
+    "con ",
+    "gallet",
+    "snack",
+    "bebida"
+   ],
+   "base": "kg"
+  },
+  "tags": []
+ },
+ {
+  "id": "fideos",
+  "name": "Fideos secos",
+  "aisle": "Almacén",
+  "fdc": 168927,
+  "fdcDesc": "Pasta, dry, unenriched",
+  "per100": {
+   "kcal": 371.0,
+   "p": 13.04,
+   "c": 74.67,
+   "f": 1.51,
+   "fib": 3.2
+  },
+  "shop": {
+   "q": [
+    "fideos tirabuzon"
+   ],
+   "must": [
+    "fideo"
+   ],
+   "anyOf": [],
+   "not": [
+    "integral",
+    "arroz",
+    "sopa",
+    "instant",
+    "listo",
+    "cabello",
+    "huevo",
+    "espinaca",
+    "rellen",
+    "sin tacc",
+    "vegetal",
+    "legumbre",
+    "lenteja",
+    "garbanzo",
+    "x 5",
+    "pack"
+   ],
+   "base": "kg"
+  },
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "fideos_integrales",
+  "name": "Fideos integrales",
+  "aisle": "Almacén",
+  "fdc": 169738,
+  "fdcDesc": "Pasta, whole-wheat, dry (Includes foods for USDA's Food Distribution Program)",
+  "per100": {
+   "kcal": 352.0,
+   "p": 13.87,
+   "c": 73.37,
+   "f": 2.93,
+   "fib": 9.2
+  },
+  "shop": {
+   "q": [
+    "fideos integrales"
+   ],
+   "must": [
+    "fideo",
+    "integral"
+   ],
+   "anyOf": [],
+   "not": [
+    "arroz",
+    "sopa",
+    "instant",
+    "sin tacc",
+    "legumbre"
+   ],
+   "base": "kg"
+  },
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "harina",
+  "name": "Harina 000",
+  "aisle": "Almacén",
+  "fdc": 169761,
+  "fdcDesc": "Wheat flour, white, all-purpose, unenriched",
+  "per100": {
+   "kcal": 364.0,
+   "p": 10.33,
+   "c": 76.31,
+   "f": 0.98,
+   "fib": 2.7
+  },
+  "shop": {
+   "q": [
+    "harina de trigo 000"
+   ],
+   "must": [
+    "harina"
+   ],
+   "anyOf": [
+    "000",
+    "0000"
+   ],
+   "not": [
+    "leudante",
+    "integral",
+    "maiz",
+    "arroz",
+    "garbanzo",
+    "almendra",
+    "pizza",
+    "pan",
+    "bizcochuelo",
+    "premezcla",
+    "mandioca",
+    "sin tacc",
+    "x 5"
+   ],
+   "base": "kg"
+  },
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "harina_integral",
+  "name": "Harina integral",
+  "aisle": "Almacén",
+  "fdc": 168893,
+  "fdcDesc": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)",
+  "per100": {
+   "kcal": 340.0,
+   "p": 13.21,
+   "c": 71.97,
+   "f": 2.5,
+   "fib": 10.7
+  },
+  "shop": {
+   "q": [
+    "harina integral"
+   ],
+   "must": [
+    "harina",
+    "integral"
+   ],
+   "anyOf": [],
+   "not": [
+    "leudante",
+    "maiz",
+    "arroz",
+    "garbanzo",
+    "premezcla",
+    "galleta",
+    "pan "
+   ],
+   "base": "kg"
+  },
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "pan_rallado",
+  "name": "Pan rallado",
+  "aisle": "Almacén",
+  "fdc": 174928,
+  "fdcDesc": "Bread, crumbs, dry, grated, plain",
+  "per100": {
+   "kcal": 395.0,
+   "p": 13.35,
+   "c": 71.98,
+   "f": 5.3,
+   "fib": 4.5
+  },
+  "shop": {
+   "q": [
+    "pan rallado"
+   ],
+   "must": [
+    "rallado"
+   ],
+   "anyOf": [
+    "pan"
+   ],
+   "not": [
+    "queso",
+    "sin tacc",
+    "rebozador",
+    "saborizado",
+    "finas hierbas"
+   ],
+   "base": "kg"
+  },
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "avena",
+  "name": "Avena arrollada",
+  "aisle": "Almacén",
+  "fdc": 173904,
+  "fdcDesc": "Cereals, oats, regular and quick, not fortified, dry",
+  "per100": {
+   "kcal": 379.0,
+   "p": 13.15,
+   "c": 67.7,
+   "f": 6.52,
+   "fib": 10.1
+  },
+  "shop": {
+   "q": [
+    "avena arrollada"
+   ],
+   "must": [
+    "avena"
+   ],
+   "anyOf": [],
+   "not": [
+    "bebida",
+    "leche",
+    "galleti",
+    "barra",
+    "cereal",
+    "granola",
+    "salvado",
+    "harina",
+    "crema",
+    "chocolate",
+    "miel",
+    "vegetal",
+    "copos de maiz",
+    "proteic",
+    "con "
+   ],
+   "base": "kg"
+  },
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "polenta",
+  "name": "Polenta",
+  "aisle": "Almacén",
+  "fdc": 171670,
+  "fdcDesc": "Cereals, corn grits, yellow, regular and quick, unenriched, dry",
+  "per100": {
+   "kcal": 371.0,
+   "p": 8.8,
+   "c": 79.6,
+   "f": 1.2,
+   "fib": 1.6
+  },
+  "shop": {
+   "q": [
+    "polenta"
+   ],
+   "must": [
+    "polenta"
+   ],
+   "anyOf": [],
+   "not": [
+    "listo",
+    "sin tacc",
+    "rebozador",
+    "x 5",
+    "box",
+    "con salsa"
+   ],
+   "base": "kg"
+  },
+  "tags": []
+ },
+ {
+  "id": "levadura",
+  "name": "Levadura seca",
+  "aisle": "Almacén",
+  "fdc": 175043,
+  "fdcDesc": "Leavening agents, yeast, baker's, active dry",
+  "per100": {
+   "kcal": 325.0,
+   "p": 40.44,
+   "c": 41.22,
+   "f": 7.61,
+   "fib": 26.9
+  },
+  "shop": {
+   "q": [
+    "levadura seca"
+   ],
+   "must": [
+    "levadura"
+   ],
+   "anyOf": [
+    "seca",
+    "sobre",
+    "instant"
+   ],
+   "not": [
+    "cerveza",
+    "nutricional",
+    "fresca",
+    "polvo para hornear",
+    "royal"
+   ],
+   "base": "kg"
+  },
+  "tags": []
+ },
+ {
+  "id": "tomate_triturado",
+  "name": "Tomate triturado",
+  "aisle": "Almacén",
+  "fdc": 170460,
+  "fdcDesc": "Tomato products, canned, puree, without salt added",
+  "per100": {
+   "kcal": 38.0,
+   "p": 1.65,
+   "c": 8.98,
+   "f": 0.21,
+   "fib": 1.9
+  },
+  "shop": {
+   "q": [
+    "tomate triturado"
+   ],
+   "must": [
+    "tomate"
+   ],
+   "anyOf": [
+    "triturado",
+    "pure",
+    "pulpa",
+    "passata"
+   ],
+   "not": [
+    "ketchup",
+    "salsa lista",
+    "con albahaca",
+    "perita entero",
+    "extracto",
+    "pizza",
+    "jugo",
+    "x 3",
+    "pack",
+    "deshidrat",
+    "seco"
+   ],
+   "base": "kg"
+  },
+  "dens": 1.03,
+  "tags": []
+ },
+ {
+  "id": "choclo_lata",
+  "name": "Choclo amarillo (lata)",
+  "aisle": "Almacén",
+  "fdc": 169214,
+  "fdcDesc": "Corn, sweet, yellow, canned, whole kernel, drained solids",
+  "per100": {
+   "kcal": 67.0,
+   "p": 2.29,
+   "c": 14.34,
+   "f": 1.22,
+   "fib": 2.0
+  },
+  "shop": {
+   "q": [
+    "choclo amarillo grano"
+   ],
+   "must": [
+    "choclo"
+   ],
+   "anyOf": [
+    "grano",
+    "lata"
+   ],
+   "not": [
+    "cremoso",
+    "crema",
+    "pisingallo",
+    "pop",
+    "harina",
+    "congelad",
+    "fresco",
+    "polenta"
+   ],
+   "base": "kg"
+  },
+  "unitG": 200,
+  "unitName": "lata",
+  "tags": []
+ },
+ {
+  "id": "arvejas",
+  "name": "Arvejas (lata)",
+  "aisle": "Almacén",
+  "fdc": 170013,
+  "fdcDesc": "Peas, green (includes baby and lesuer types), canned, drained solids, unprepared",
+  "per100": {
+   "kcal": 68.0,
+   "p": 4.47,
+   "c": 11.36,
+   "f": 0.8,
+   "fib": 4.9
+  },
+  "shop": {
+   "q": [
+    "arvejas"
+   ],
+   "must": [
+    "arveja"
+   ],
+   "anyOf": [],
+   "not": [
+    "congelad",
+    "con zanahoria",
+    "partida",
+    "seca",
+    "harina",
+    "snack",
+    "jardinera"
+   ],
+   "base": "kg"
+  },
+  "unitG": 200,
+  "unitName": "lata",
+  "tags": []
+ },
+ {
+  "id": "aceite_girasol",
+  "name": "Aceite de girasol",
+  "aisle": "Almacén",
+  "fdc": 171025,
+  "fdcDesc": "Oil, sunflower, linoleic, (approx. 65%)",
+  "per100": {
+   "kcal": 884.0,
+   "p": 0.0,
+   "c": 0.0,
+   "f": 100.0,
+   "fib": 0.0
+  },
+  "shop": {
+   "q": [
+    "aceite de girasol"
+   ],
+   "must": [
+    "aceite",
+    "girasol"
+   ],
+   "anyOf": [],
+   "not": [
+    "alto oleico",
+    "aerosol",
+    "spray",
+    "mezcla",
+    "oliva",
+    "maiz",
+    "atun",
+    "sardina",
+    "x 5",
+    "bidon"
+   ],
+   "base": "l"
+  },
+  "dens": 0.92,
+  "tags": []
+ },
+ {
+  "id": "aceite_oliva",
+  "name": "Aceite de oliva",
+  "aisle": "Almacén",
+  "fdc": 171413,
+  "fdcDesc": "Oil, olive, salad or cooking",
+  "per100": {
+   "kcal": 884.0,
+   "p": 0.0,
+   "c": 0.0,
+   "f": 100.0,
+   "fib": 0.0
+  },
+  "shop": {
+   "q": [
+    "aceite de oliva"
+   ],
+   "must": [
+    "aceite",
+    "oliva"
+   ],
+   "anyOf": [],
+   "not": [
+    "aerosol",
+    "spray",
+    "mezcla",
+    "atun",
+    "sardina",
+    "aceituna",
+    "jabon",
+    "girasol",
+    "mayonesa",
+    "mayoliva",
+    "hummus"
+   ],
+   "base": "l"
+  },
+  "dens": 0.92,
+  "tags": []
+ },
+ {
+  "id": "azucar",
+  "name": "Azúcar",
+  "aisle": "Almacén",
+  "fdc": 169655,
+  "fdcDesc": "Sugars, granulated",
+  "per100": {
+   "kcal": 387.0,
+   "p": 0.0,
+   "c": 99.98,
+   "f": 0.0,
+   "fib": 0.0
+  },
+  "shop": {
+   "q": [
+    "azucar",
+    "azucar comun"
+   ],
+   "must": [
+    "azucar"
+   ],
+   "anyOf": [],
+   "not": [
+    "impalpable",
+    "mascabo",
+    "negra",
+    "organica",
+    "stevia",
+    "edulcorante",
+    "sin azucar",
+    "glas",
+    "rubia",
+    "algodon",
+    "caramel",
+    "x 10",
+    "sobre",
+    "sobrecito"
+   ],
+   "base": "kg"
+  },
+  "tags": []
+ },
+ {
+  "id": "dulce_de_leche",
+  "name": "Dulce de leche",
+  "aisle": "Almacén",
+  "fdc": 173461,
+  "fdcDesc": "Dulce de Leche",
+  "per100": {
+   "kcal": 315.0,
+   "p": 6.84,
+   "c": 55.35,
+   "f": 7.35,
+   "fib": 0.0
+  },
+  "shop": {
+   "q": [
+    "dulce de leche"
+   ],
+   "must": [
+    "dulce de leche"
+   ],
+   "anyOf": [],
+   "not": [
+    "alfajor",
+    "galleti",
+    "helado",
+    "bizcocho",
+    "postre",
+    "oblea",
+    "budin",
+    "barra",
+    "bocad",
+    "tableta",
+    "light",
+    "cero",
+    "repostero",
+    "cereal",
+    "okebon",
+    "galleta"
+   ],
+   "base": "kg"
+  },
+  "tags": [
+   "lactosa"
+  ]
+ },
+ {
+  "id": "mermelada",
+  "name": "Mermelada",
+  "aisle": "Almacén",
+  "fdc": 169641,
+  "fdcDesc": "Jams and preserves",
+  "per100": {
+   "kcal": 278.0,
+   "p": 0.37,
+   "c": 68.86,
+   "f": 0.07,
+   "fib": 1.1
+  },
+  "shop": {
+   "q": [
+    "mermelada"
+   ],
+   "must": [
+    "mermelada"
+   ],
+   "anyOf": [],
+   "not": [
+    "light",
+    "sin azucar",
+    "dietetica",
+    "cero",
+    "diet",
+    "reducid"
+   ],
+   "base": "kg"
+  },
+  "tags": []
+ },
+ {
+  "id": "mayonesa",
+  "name": "Mayonesa",
+  "aisle": "Almacén",
+  "fdc": 171009,
+  "fdcDesc": "Salad dressing, mayonnaise, regular",
+  "per100": {
+   "kcal": 680.0,
+   "p": 0.96,
+   "c": 0.57,
+   "f": 74.85,
+   "fib": 0.0
+  },
+  "shop": {
+   "q": [
+    "mayonesa"
+   ],
+   "must": [
+    "mayonesa"
+   ],
+   "anyOf": [],
+   "not": [
+    "light",
+    "aderezo",
+    "vegana",
+    "ajo",
+    "limon",
+    "sachet",
+    "doypack 2",
+    "x 2",
+    "liviana"
+   ],
+   "base": "kg"
+  },
+  "tags": []
+ },
+ {
+  "id": "cacao",
+  "name": "Cacao amargo",
+  "aisle": "Almacén",
+  "fdc": 169593,
+  "fdcDesc": "Cocoa, dry powder, unsweetened",
+  "per100": {
+   "kcal": 228.0,
+   "p": 19.6,
+   "c": 57.9,
+   "f": 13.7,
+   "fib": 37.0
+  },
+  "shop": {
+   "q": [
+    "cacao amargo",
+    "cacao amargo en polvo"
+   ],
+   "must": [
+    "cacao"
+   ],
+   "anyOf": [
+    "amargo"
+   ],
+   "not": [
+    "chocolate",
+    "bebida",
+    "leche",
+    "galleti",
+    "alfajor",
+    "barra",
+    "tableta",
+    "nesquik",
+    "toddy"
+   ],
+   "base": "kg"
+  },
+  "tags": []
+ },
+ {
+  "id": "pan_integral",
+  "name": "Pan lactal integral",
+  "aisle": "Panificados y masas",
+  "fdc": 168013,
+  "fdcDesc": "Bread, multi-grain (includes whole-grain)",
+  "per100": {
+   "kcal": 265.0,
+   "p": 13.36,
+   "c": 43.34,
+   "f": 4.23,
+   "fib": 7.4
+  },
+  "shop": {
+   "q": [
+    "pan lactal integral",
+    "pan lactal salvado"
+   ],
+   "must": [
+    "pan"
+   ],
+   "anyOf": [
+    "integral",
+    "salvado",
+    "multicereal",
+    "semilla"
+   ],
+   "not": [
+    "rallado",
+    "hamburgues",
+    "pancho",
+    "tostad",
+    "sin tacc",
+    "galleta",
+    "pan dulce",
+    "sandwich"
+   ],
+   "base": "kg"
+  },
+  "unitG": 27,
+  "unitName": "rebanada",
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "pan_frances",
+  "name": "Pan (de panadería)",
+  "aisle": "Panificados y masas",
+  "fdc": 172675,
+  "fdcDesc": "Bread, french or vienna (includes sourdough)",
+  "per100": {
+   "kcal": 272.0,
+   "p": 10.75,
+   "c": 51.88,
+   "f": 2.42,
+   "fib": 2.2
+  },
+  "shop": {
+   "q": [
+    "pan frances",
+    "pan flauta"
+   ],
+   "must": [
+    "pan"
+   ],
+   "anyOf": [
+    "frances",
+    "flauta",
+    "baguette",
+    "felipe",
+    "mignon",
+    "criollo"
+   ],
+   "not": [
+    "rallado",
+    "lactal",
+    "hamburgues",
+    "pancho",
+    "tostad",
+    "sin tacc",
+    "congelad",
+    "pan dulce",
+    "rellen",
+    "ajo",
+    "sin gluten",
+    "schar"
+   ],
+   "base": "kg"
+  },
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "tapa_empanada",
+  "name": "Tapas de empanada (x12)",
+  "aisle": "Panificados y masas",
+  "fdc": 167535,
+  "fdcDesc": "Tortillas, ready-to-bake or -fry, flour, shelf stable",
+  "per100": {
+   "kcal": 297.0,
+   "p": 8.01,
+   "c": 49.27,
+   "f": 7.58,
+   "fib": 2.4
+  },
+  "shop": {
+   "q": [
+    "tapas para empanadas",
+    "tapas de empanadas criollas"
+   ],
+   "must": [
+    "empanada"
+   ],
+   "anyOf": [
+    "tapa",
+    "disco",
+    "masa"
+   ],
+   "not": [
+    "congelad",
+    "copetin",
+    "hojaldre",
+    "rellen",
+    "de carne",
+    "de pollo",
+    "jamon",
+    "sin tacc"
+   ],
+   "base": "u"
+  },
+  "unitG": 26,
+  "unitName": "tapa",
+  "note": "USDA no tiene tapas de empanada; se usa 'tortillas de trigo' (valores muy parecidos a la etiqueta de La Salteña).",
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "tapa_tarta",
+  "name": "Tapa de tarta (x2)",
+  "aisle": "Panificados y masas",
+  "fdc": 167535,
+  "fdcDesc": "Tortillas, ready-to-bake or -fry, flour, shelf stable",
+  "per100": {
+   "kcal": 297.0,
+   "p": 8.01,
+   "c": 49.27,
+   "f": 7.58,
+   "fib": 2.4
+  },
+  "shop": {
+   "q": [
+    "tapas para tarta",
+    "masa para tarta"
+   ],
+   "must": [
+    "tarta"
+   ],
+   "anyOf": [
+    "tapa",
+    "masa",
+    "disco"
+   ],
+   "not": [
+    "congelad",
+    "rellen",
+    "sin tacc",
+    "jamon",
+    "dulce",
+    "verdura",
+    "calabaza",
+    "pascualina lista"
+   ],
+   "base": "u"
+  },
+  "unitG": 190,
+  "unitName": "tapa",
+  "note": "Aproximado con 'tortillas de trigo'.",
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "tortillas",
+  "name": "Rapiditas / tortillas de trigo",
+  "aisle": "Panificados y masas",
+  "fdc": 167535,
+  "fdcDesc": "Tortillas, ready-to-bake or -fry, flour, shelf stable",
+  "per100": {
+   "kcal": 297.0,
+   "p": 8.01,
+   "c": 49.27,
+   "f": 7.58,
+   "fib": 2.4
+  },
+  "shop": {
+   "q": [
+    "rapiditas"
+   ],
+   "must": [
+    "rapiditas"
+   ],
+   "anyOf": [],
+   "not": [
+    "sin tacc"
+   ],
+   "base": "u"
+  },
+  "unitG": 40,
+  "unitName": "u",
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "lentejas",
+  "name": "Lentejas",
+  "aisle": "Legumbres, semillas y frutos secos",
+  "fdc": 172420,
+  "fdcDesc": "Lentils, raw",
+  "per100": {
+   "kcal": 352.0,
+   "p": 24.63,
+   "c": 63.35,
+   "f": 1.06,
+   "fib": 10.7
+  },
+  "shop": {
+   "q": [
+    "lentejas"
+   ],
+   "must": [
+    "lenteja"
+   ],
+   "anyOf": [],
+   "not": [
+    "lata",
+    "coccion",
+    "cocida",
+    "fideo",
+    "harina",
+    "pasta",
+    "hamburgues",
+    "snack",
+    "sopa",
+    "guiso",
+    "x 5",
+    "roja",
+    "coral",
+    "listo",
+    "remojad",
+    "conserva",
+    "lata",
+    "sin sal"
+   ],
+   "base": "kg"
+  },
+  "tags": []
+ },
+ {
+  "id": "garbanzos",
+  "name": "Garbanzos",
+  "aisle": "Legumbres, semillas y frutos secos",
+  "fdc": 173756,
+  "fdcDesc": "Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",
+  "per100": {
+   "kcal": 378.0,
+   "p": 20.47,
+   "c": 62.95,
+   "f": 6.04,
+   "fib": 12.2
+  },
+  "shop": {
+   "q": [
+    "garbanzos"
+   ],
+   "must": [
+    "garbanzo"
+   ],
+   "anyOf": [],
+   "not": [
+    "lata",
+    "cocido",
+    "harina",
+    "pasta",
+    "fideo",
+    "hummus",
+    "snack",
+    "hamburgues",
+    "listo",
+    "tetra",
+    "remojad",
+    "conserva",
+    "lata",
+    "sin sal"
+   ],
+   "base": "kg"
+  },
+  "tags": []
+ },
+ {
+  "id": "porotos",
+  "name": "Porotos negros",
+  "aisle": "Legumbres, semillas y frutos secos",
+  "fdc": 173734,
+  "fdcDesc": "Beans, black, mature seeds, raw",
+  "per100": {
+   "kcal": 341.0,
+   "p": 21.6,
+   "c": 62.36,
+   "f": 1.42,
+   "fib": 15.5
+  },
+  "shop": {
+   "q": [
+    "porotos negros"
+   ],
+   "must": [
+    "poroto"
+   ],
+   "anyOf": [
+    "negro"
+   ],
+   "not": [
+    "lata",
+    "cocido",
+    "listo",
+    "harina",
+    "snack",
+    "tetra",
+    "remojad",
+    "conserva",
+    "lata",
+    "sin sal"
+   ],
+   "base": "kg"
+  },
+  "tags": []
+ },
+ {
+  "id": "porotos_alubia",
+  "name": "Porotos alubia",
+  "aisle": "Legumbres, semillas y frutos secos",
+  "fdc": 175202,
+  "fdcDesc": "Beans, white, mature seeds, raw",
+  "per100": {
+   "kcal": 333.0,
+   "p": 23.36,
+   "c": 60.27,
+   "f": 0.85,
+   "fib": 15.2
+  },
+  "shop": {
+   "q": [
+    "porotos alubia"
+   ],
+   "must": [
+    "poroto"
+   ],
+   "anyOf": [
+    "alubia",
+    "blanco"
+   ],
+   "not": [
+    "lata",
+    "cocido",
+    "listo",
+    "harina",
+    "tetra",
+    "remojad",
+    "conserva",
+    "lata",
+    "sin sal"
+   ],
+   "base": "kg"
+  },
+  "tags": []
+ },
+ {
+  "id": "chia",
+  "name": "Semillas de chía",
+  "aisle": "Legumbres, semillas y frutos secos",
+  "fdc": 170554,
+  "fdcDesc": "Seeds, chia seeds, dried",
+  "per100": {
+   "kcal": 486.0,
+   "p": 16.54,
+   "c": 42.12,
+   "f": 30.74,
+   "fib": 34.4
+  },
+  "shop": {
+   "q": [
+    "semillas de chia"
+   ],
+   "must": [
+    "chia"
+   ],
+   "anyOf": [],
+   "not": [
+    "barra",
+    "galleti",
+    "bebida",
+    "pan",
+    "cereal",
+    "harina",
+    "aceite",
+    "mix",
+    "bizcoch",
+    "jugo",
+    "galleta",
+    "mezcla"
+   ],
+   "base": "kg",
+   "lead": 2
+  },
+  "tags": []
+ },
+ {
+  "id": "lino",
+  "name": "Semillas de lino",
+  "aisle": "Legumbres, semillas y frutos secos",
+  "fdc": 169414,
+  "fdcDesc": "Seeds, flaxseed",
+  "per100": {
+   "kcal": 534.0,
+   "p": 18.29,
+   "c": 28.88,
+   "f": 42.16,
+   "fib": 27.3
+  },
+  "shop": {
+   "q": [
+    "semillas de lino"
+   ],
+   "must": [
+    "lino"
+   ],
+   "anyOf": [],
+   "not": [
+    "barra",
+    "galleti",
+    "bebida",
+    "pan",
+    "cereal",
+    "harina",
+    "aceite",
+    "mix",
+    "molid"
+   ],
+   "base": "kg"
+  },
+  "tags": []
+ },
+ {
+  "id": "mani",
+  "name": "Maní pelado",
+  "aisle": "Legumbres, semillas y frutos secos",
+  "fdc": 172430,
+  "fdcDesc": "Peanuts, all types, raw",
+  "per100": {
+   "kcal": 567.0,
+   "p": 25.8,
+   "c": 16.13,
+   "f": 49.24,
+   "fib": 8.5
+  },
+  "shop": {
+   "q": [
+    "mani pelado"
+   ],
+   "must": [
+    "mani"
+   ],
+   "anyOf": [],
+   "not": [
+    "manteca",
+    "japones",
+    "confitad",
+    "bañado",
+    "chocolate",
+    "alfajor",
+    "garrapiñ",
+    "salado",
+    "con sal",
+    "mix",
+    "pasta",
+    "crema",
+    "golosina",
+    "bocad",
+    "turron",
+    "chocotrio"
+   ],
+   "base": "kg"
+  },
+  "tags": [
+   "frutos_secos"
+  ]
+ },
+ {
+  "id": "mantequilla_mani",
+  "name": "Pasta de maní",
+  "aisle": "Legumbres, semillas y frutos secos",
+  "fdc": 172470,
+  "fdcDesc": "Peanut butter, smooth style, without salt",
+  "per100": {
+   "kcal": 598.0,
+   "p": 22.21,
+   "c": 22.31,
+   "f": 51.36,
+   "fib": 5.0
+  },
+  "shop": {
+   "q": [
+    "pasta de mani"
+   ],
+   "must": [
+    "mani"
+   ],
+   "anyOf": [
+    "pasta",
+    "manteca",
+    "crema"
+   ],
+   "not": [
+    "alfajor",
+    "bocad",
+    "galleti",
+    "chocolate",
+    "golosina",
+    "turron",
+    "barra",
+    "bombon",
+    "chocotrio",
+    "nestle"
+   ],
+   "base": "kg"
+  },
+  "tags": [
+   "frutos_secos"
+  ]
+ },
+ {
+  "id": "nueces",
+  "name": "Nueces",
+  "aisle": "Legumbres, semillas y frutos secos",
+  "fdc": 170187,
+  "fdcDesc": "Nuts, walnuts, english",
+  "per100": {
+   "kcal": 654.0,
+   "p": 15.23,
+   "c": 13.71,
+   "f": 65.21,
+   "fib": 6.7
+  },
+  "shop": {
+   "q": [
+    "nueces mariposa",
+    "nuez mariposa",
+    "nueces peladas"
+   ],
+   "must": [],
+   "anyOf": [
+    "nuez",
+    "nueces"
+   ],
+   "not": [
+    "moscada",
+    "pecan",
+    "budin",
+    "galleti",
+    "alfajor",
+    "mix",
+    "helado",
+    "aceite",
+    "taza",
+    "mug",
+    "moscada"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "tags": [
+   "frutos_secos"
+  ]
+ },
+ {
+  "id": "papa",
+  "name": "Papa",
+  "aisle": "Frutas y verduras",
+  "fdc": 170026,
+  "fdcDesc": "Potatoes, flesh and skin, raw",
+  "per100": {
+   "kcal": 77.0,
+   "p": 2.05,
+   "c": 17.49,
+   "f": 0.09,
+   "fib": 2.1
+  },
+  "shop": {
+   "q": [
+    "papa"
+   ],
+   "must": [
+    "papa"
+   ],
+   "anyOf": [],
+   "not": [
+    "batata",
+    "frita",
+    "fritas",
+    "congelad",
+    "noisette",
+    "pure",
+    "chips",
+    "snack",
+    "papaya",
+    "rodajas",
+    "bastones",
+    "pay",
+    "rejilla",
+    "smile",
+    "carita"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "unitG": 200,
+  "unitName": "u",
+  "tags": []
+ },
+ {
+  "id": "batata",
+  "name": "Batata",
+  "aisle": "Frutas y verduras",
+  "fdc": 168482,
+  "fdcDesc": "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)",
+  "per100": {
+   "kcal": 86.0,
+   "p": 1.57,
+   "c": 20.12,
+   "f": 0.05,
+   "fib": 3.0
+  },
+  "shop": {
+   "q": [
+    "batata"
+   ],
+   "must": [
+    "batata"
+   ],
+   "anyOf": [],
+   "not": [
+    "dulce",
+    "frita",
+    "chips",
+    "congelad",
+    "pure",
+    "snack",
+    "bastones",
+    "dce",
+    "pepas"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "unitG": 250,
+  "unitName": "u",
+  "tags": []
+ },
+ {
+  "id": "cebolla",
+  "name": "Cebolla",
+  "aisle": "Frutas y verduras",
+  "fdc": 170000,
+  "fdcDesc": "Onions, raw",
+  "per100": {
+   "kcal": 40.0,
+   "p": 1.1,
+   "c": 9.34,
+   "f": 0.1,
+   "fib": 1.7
+  },
+  "shop": {
+   "q": [
+    "cebolla"
+   ],
+   "must": [
+    "cebolla"
+   ],
+   "anyOf": [],
+   "not": [
+    "verdeo",
+    "morada",
+    "polvo",
+    "deshidrat",
+    "congelad",
+    "frita",
+    "crispy",
+    "aros",
+    "salsa",
+    "sopa",
+    "caramel",
+    "escabeche",
+    "encurtid",
+    "chips",
+    "sabor",
+    "roja"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "unitG": 150,
+  "unitName": "u",
+  "tags": []
+ },
+ {
+  "id": "tomate",
+  "name": "Tomate",
+  "aisle": "Frutas y verduras",
+  "fdc": 170457,
+  "fdcDesc": "Tomatoes, red, ripe, raw, year round average",
+  "per100": {
+   "kcal": 18.0,
+   "p": 0.88,
+   "c": 3.89,
+   "f": 0.2,
+   "fib": 1.2
+  },
+  "shop": {
+   "q": [
+    "tomate redondo",
+    "tomate"
+   ],
+   "must": [
+    "tomate"
+   ],
+   "anyOf": [],
+   "not": [
+    "triturado",
+    "pure",
+    "perita en lata",
+    "lata",
+    "salsa",
+    "ketchup",
+    "seco",
+    "cherry",
+    "pulpa",
+    "extracto",
+    "jugo",
+    "deshidrat",
+    "pizza",
+    "conserva",
+    "entero",
+    "en cubos",
+    "passata",
+    "perita",
+    "cubeteado",
+    "lata"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "unitG": 150,
+  "unitName": "u",
+  "tags": []
+ },
+ {
+  "id": "zanahoria",
+  "name": "Zanahoria",
+  "aisle": "Frutas y verduras",
+  "fdc": 170393,
+  "fdcDesc": "Carrots, raw",
+  "per100": {
+   "kcal": 41.0,
+   "p": 0.93,
+   "c": 9.58,
+   "f": 0.24,
+   "fib": 2.8
+  },
+  "shop": {
+   "q": [
+    "zanahoria"
+   ],
+   "must": [
+    "zanahoria"
+   ],
+   "anyOf": [],
+   "not": [
+    "rallada",
+    "jugo",
+    "congelad",
+    "bebe",
+    "baby",
+    "jardinera",
+    "con arveja",
+    "pure",
+    "snack",
+    "torta",
+    "budin"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "unitG": 100,
+  "unitName": "u",
+  "tags": []
+ },
+ {
+  "id": "zapallo",
+  "name": "Zapallo anco / calabaza",
+  "aisle": "Frutas y verduras",
+  "fdc": 169295,
+  "fdcDesc": "Squash, winter, butternut, raw",
+  "per100": {
+   "kcal": 45.0,
+   "p": 1.0,
+   "c": 11.69,
+   "f": 0.1,
+   "fib": 2.0
+  },
+  "shop": {
+   "q": [
+    "zapallo anco",
+    "calabaza"
+   ],
+   "must": [],
+   "anyOf": [
+    "zapallo",
+    "calabaza",
+    "anco"
+   ],
+   "not": [
+    "zapallito",
+    "congelad",
+    "pure",
+    "sopa",
+    "dulce",
+    "cubos",
+    "en almibar"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "tags": []
+ },
+ {
+  "id": "zapallito",
+  "name": "Zapallito",
+  "aisle": "Frutas y verduras",
+  "fdc": 169291,
+  "fdcDesc": "Squash, summer, zucchini, includes skin, raw",
+  "per100": {
+   "kcal": 17.0,
+   "p": 1.21,
+   "c": 3.11,
+   "f": 0.32,
+   "fib": 1.0
+  },
+  "shop": {
+   "q": [
+    "zapallito"
+   ],
+   "must": [
+    "zapallito"
+   ],
+   "anyOf": [],
+   "not": [
+    "congelad",
+    "rellen",
+    "tarta"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "unitG": 200,
+  "unitName": "u",
+  "tags": []
+ },
+ {
+  "id": "morron",
+  "name": "Morrón rojo",
+  "aisle": "Frutas y verduras",
+  "fdc": 170108,
+  "fdcDesc": "Peppers, sweet, red, raw",
+  "per100": {
+   "kcal": 26.0,
+   "p": 0.99,
+   "c": 6.03,
+   "f": 0.3,
+   "fib": 2.1
+  },
+  "shop": {
+   "q": [
+    "morron rojo",
+    "morron"
+   ],
+   "must": [
+    "morron"
+   ],
+   "anyOf": [],
+   "not": [
+    "lata",
+    "asado",
+    "conserva",
+    "en tiras",
+    "congelad",
+    "escabeche",
+    "salsa",
+    "pimenton",
+    "frasco",
+    "verde",
+    "amarillo",
+    "verde",
+    "morixe",
+    "enteros",
+    "deshidrat",
+    "knorr"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "unitG": 180,
+  "unitName": "u",
+  "tags": []
+ },
+ {
+  "id": "lechuga",
+  "name": "Lechuga",
+  "aisle": "Frutas y verduras",
+  "fdc": 169249,
+  "fdcDesc": "Lettuce, green leaf, raw",
+  "per100": {
+   "kcal": 15.0,
+   "p": 1.36,
+   "c": 2.87,
+   "f": 0.15,
+   "fib": 1.3
+  },
+  "shop": {
+   "q": [
+    "lechuga",
+    "lechuga criolla"
+   ],
+   "must": [
+    "lechuga"
+   ],
+   "anyOf": [],
+   "not": [
+    "ensalada mix",
+    "semilla"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "unitG": 300,
+  "unitName": "planta",
+  "tags": []
+ },
+ {
+  "id": "espinaca",
+  "name": "Espinaca",
+  "aisle": "Frutas y verduras",
+  "fdc": 168462,
+  "fdcDesc": "Spinach, raw",
+  "per100": {
+   "kcal": 23.0,
+   "p": 2.86,
+   "c": 3.63,
+   "f": 0.39,
+   "fib": 2.2
+  },
+  "shop": {
+   "q": [
+    "espinaca"
+   ],
+   "must": [
+    "espinaca"
+   ],
+   "anyOf": [],
+   "not": [
+    "congelad",
+    "fideo",
+    "tarta",
+    "raviol",
+    "canel",
+    "bocad",
+    "medallon",
+    "pasta",
+    "hamburgues",
+    "nugget",
+    "croqueta",
+    "tallarin",
+    "ñoqui",
+    "pascualina",
+    "tapa",
+    "sopa",
+    "polenta",
+    "capelett",
+    "crema",
+    "lata",
+    "tortilla"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "tags": []
+ },
+ {
+  "id": "acelga",
+  "name": "Acelga",
+  "aisle": "Frutas y verduras",
+  "fdc": 169991,
+  "fdcDesc": "Chard, swiss, raw",
+  "per100": {
+   "kcal": 19.0,
+   "p": 1.8,
+   "c": 3.74,
+   "f": 0.2,
+   "fib": 1.6
+  },
+  "shop": {
+   "q": [
+    "acelga"
+   ],
+   "must": [
+    "acelga"
+   ],
+   "anyOf": [],
+   "not": [
+    "congelad",
+    "tarta",
+    "medallon",
+    "bocad",
+    "pascualina",
+    "hamburgues",
+    "croqueta"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "tags": []
+ },
+ {
+  "id": "brocoli",
+  "name": "Brócoli",
+  "aisle": "Frutas y verduras",
+  "fdc": 170379,
+  "fdcDesc": "Broccoli, raw",
+  "per100": {
+   "kcal": 34.0,
+   "p": 2.82,
+   "c": 6.64,
+   "f": 0.37,
+   "fib": 2.6
+  },
+  "shop": {
+   "q": [
+    "brocoli"
+   ],
+   "must": [
+    "brocoli"
+   ],
+   "anyOf": [],
+   "not": [
+    "congelad",
+    "medallon",
+    "bocad",
+    "hamburgues",
+    "sopa",
+    "nugget",
+    "croqueta",
+    "mbox",
+    "menu box",
+    "pasta"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "tags": []
+ },
+ {
+  "id": "ajo",
+  "name": "Ajo",
+  "aisle": "Frutas y verduras",
+  "fdc": 169230,
+  "fdcDesc": "Garlic, raw",
+  "per100": {
+   "kcal": 149.0,
+   "p": 6.36,
+   "c": 33.06,
+   "f": 0.5,
+   "fib": 2.1
+  },
+  "shop": {
+   "q": [
+    "ajo"
+   ],
+   "must": [
+    "ajo"
+   ],
+   "anyOf": [],
+   "not": [
+    "polvo",
+    "deshidrat",
+    "granulado",
+    "sal",
+    "aceite",
+    "salsa",
+    "pan",
+    "mayonesa",
+    "aderezo",
+    "molido",
+    "perejil",
+    "pasta",
+    "ajo y",
+    "ajillo",
+    "en escamas",
+    "negro",
+    "picado",
+    "hummus",
+    "echalote",
+    "ahumado",
+    "triturado"
+   ],
+   "base": "kg",
+   "lead": 2
+  },
+  "unitG": 5,
+  "unitName": "diente",
+  "tags": []
+ },
+ {
+  "id": "berenjena",
+  "name": "Berenjena",
+  "aisle": "Frutas y verduras",
+  "fdc": 169228,
+  "fdcDesc": "Eggplant, raw",
+  "per100": {
+   "kcal": 25.0,
+   "p": 0.98,
+   "c": 5.88,
+   "f": 0.18,
+   "fib": 3.0
+  },
+  "shop": {
+   "q": [
+    "berenjena"
+   ],
+   "must": [
+    "berenjena"
+   ],
+   "anyOf": [],
+   "not": [
+    "escabeche",
+    "conserva",
+    "milanesa",
+    "congelad",
+    "frasco",
+    "rebozad"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "unitG": 300,
+  "unitName": "u",
+  "tags": []
+ },
+ {
+  "id": "champinon",
+  "name": "Champiñones",
+  "aisle": "Frutas y verduras",
+  "fdc": 169251,
+  "fdcDesc": "Mushrooms, white, raw",
+  "per100": {
+   "kcal": 22.0,
+   "p": 3.09,
+   "c": 3.26,
+   "f": 0.34,
+   "fib": 1.0
+  },
+  "shop": {
+   "q": [
+    "champignon"
+   ],
+   "must": [
+    "champi"
+   ],
+   "anyOf": [],
+   "not": [
+    "lata",
+    "conserva",
+    "salsa",
+    "sopa",
+    "frasco",
+    "laminado en",
+    "pizza",
+    "crema",
+    "congelad",
+    "seco",
+    "deshidrat"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "tags": []
+ },
+ {
+  "id": "repollo",
+  "name": "Repollo",
+  "aisle": "Frutas y verduras",
+  "fdc": 169975,
+  "fdcDesc": "Cabbage, raw",
+  "per100": {
+   "kcal": 25.0,
+   "p": 1.28,
+   "c": 5.8,
+   "f": 0.1,
+   "fib": 2.5
+  },
+  "shop": {
+   "q": [
+    "repollo"
+   ],
+   "must": [
+    "repollo"
+   ],
+   "anyOf": [],
+   "not": [
+    "chucrut",
+    "colorado",
+    "morado",
+    "rojo",
+    "congelad",
+    "bruselas"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "tags": []
+ },
+ {
+  "id": "remolacha",
+  "name": "Remolacha",
+  "aisle": "Frutas y verduras",
+  "fdc": 169145,
+  "fdcDesc": "Beets, raw",
+  "per100": {
+   "kcal": 43.0,
+   "p": 1.61,
+   "c": 9.56,
+   "f": 0.17,
+   "fib": 2.8
+  },
+  "shop": {
+   "q": [
+    "remolacha"
+   ],
+   "must": [
+    "remolacha"
+   ],
+   "anyOf": [],
+   "not": [
+    "lata",
+    "conserva",
+    "rallada",
+    "frasco",
+    "jugo",
+    "azucar",
+    "polvo"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "unitG": 150,
+  "unitName": "u",
+  "tags": []
+ },
+ {
+  "id": "chaucha",
+  "name": "Chauchas",
+  "aisle": "Frutas y verduras",
+  "fdc": 169961,
+  "fdcDesc": "Beans, snap, green, raw",
+  "per100": {
+   "kcal": 31.0,
+   "p": 1.83,
+   "c": 6.97,
+   "f": 0.22,
+   "fib": 2.7
+  },
+  "shop": {
+   "q": [
+    "chauchas",
+    "chaucha"
+   ],
+   "must": [
+    "chaucha"
+   ],
+   "anyOf": [],
+   "not": [
+    "congelad",
+    "lata",
+    "conserva"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "tags": []
+ },
+ {
+  "id": "pepino",
+  "name": "Pepino",
+  "aisle": "Frutas y verduras",
+  "fdc": 168409,
+  "fdcDesc": "Cucumber, with peel, raw",
+  "per100": {
+   "kcal": 15.0,
+   "p": 0.65,
+   "c": 3.63,
+   "f": 0.11,
+   "fib": 0.5
+  },
+  "shop": {
+   "q": [
+    "pepino"
+   ],
+   "must": [
+    "pepino"
+   ],
+   "anyOf": [],
+   "not": [
+    "pickle",
+    "encurtid",
+    "frasco",
+    "conserva",
+    "agridulce",
+    "snack",
+    "jabon",
+    "aloe",
+    "crema",
+    "gel"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "unitG": 250,
+  "unitName": "u",
+  "tags": []
+ },
+ {
+  "id": "palta",
+  "name": "Palta",
+  "aisle": "Frutas y verduras",
+  "fdc": 171705,
+  "fdcDesc": "Avocados, raw, all commercial varieties",
+  "per100": {
+   "kcal": 160.0,
+   "p": 2.0,
+   "c": 8.53,
+   "f": 14.66,
+   "fib": 6.7
+  },
+  "shop": {
+   "q": [
+    "palta"
+   ],
+   "must": [
+    "palta"
+   ],
+   "anyOf": [],
+   "not": [
+    "guacamole",
+    "aceite",
+    "pulpa",
+    "congelad",
+    "salsa",
+    "dip",
+    "acondicionador",
+    "shampoo",
+    "hair",
+    "fructis",
+    "mascara",
+    "crema de peinar"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "unitG": 200,
+  "unitName": "u",
+  "tags": []
+ },
+ {
+  "id": "limon",
+  "name": "Limón",
+  "aisle": "Frutas y verduras",
+  "fdc": 167746,
+  "fdcDesc": "Lemons, raw, without peel",
+  "per100": {
+   "kcal": 29.0,
+   "p": 1.1,
+   "c": 9.32,
+   "f": 0.3,
+   "fib": 2.8
+  },
+  "shop": {
+   "q": [
+    "limon"
+   ],
+   "must": [
+    "limon"
+   ],
+   "anyOf": [],
+   "not": [
+    "jugo",
+    "exprimido",
+    "bebida",
+    "agua",
+    "sabor",
+    "galleti",
+    "pie",
+    "te",
+    "mermelada",
+    "pomelo",
+    "budin",
+    "alfajor",
+    "postre",
+    "helado",
+    "gaseosa",
+    "jabon",
+    "detergente",
+    "lavavajilla",
+    "limpia",
+    "desodor",
+    "aromat",
+    "esencia",
+    "caramelo",
+    "ralladura",
+    "tónica",
+    "tonica",
+    "aderezo",
+    "bizcocho",
+    "amargo"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "unitG": 120,
+  "unitName": "u",
+  "tags": []
+ },
+ {
+  "id": "banana",
+  "name": "Banana",
+  "aisle": "Frutas y verduras",
+  "fdc": 173944,
+  "fdcDesc": "Bananas, raw",
+  "per100": {
+   "kcal": 89.0,
+   "p": 1.09,
+   "c": 22.84,
+   "f": 0.33,
+   "fib": 2.6
+  },
+  "shop": {
+   "q": [
+    "banana"
+   ],
+   "must": [
+    "banana"
+   ],
+   "anyOf": [],
+   "not": [
+    "chips",
+    "deshidrat",
+    "licuado",
+    "yogur",
+    "bebida",
+    "sabor",
+    "budin",
+    "alfajor",
+    "galleti",
+    "helado",
+    "postre",
+    "cereal",
+    "pure",
+    "bebe",
+    "snack",
+    "papilla",
+    "golosina",
+    "dulce",
+    "bizcocho"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "unitG": 120,
+  "unitName": "u",
+  "tags": []
+ },
+ {
+  "id": "manzana",
+  "name": "Manzana",
+  "aisle": "Frutas y verduras",
+  "fdc": 171688,
+  "fdcDesc": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+  "per100": {
+   "kcal": 52.0,
+   "p": 0.26,
+   "c": 13.81,
+   "f": 0.17,
+   "fib": 2.4
+  },
+  "shop": {
+   "q": [
+    "manzana roja",
+    "manzana"
+   ],
+   "must": [
+    "manzana"
+   ],
+   "anyOf": [],
+   "not": [
+    "jugo",
+    "sidra",
+    "pure",
+    "compota",
+    "deshidrat",
+    "chips",
+    "sabor",
+    "yogur",
+    "postre",
+    "bebida",
+    "galleti",
+    "cereal",
+    "mermelada",
+    "bebe",
+    "papilla",
+    "gaseosa",
+    "vinagre",
+    "tarta",
+    "strudel",
+    "budin",
+    "aros",
+    "te ",
+    "barra",
+    "snack",
+    "agua",
+    "golosina",
+    "jalea",
+    "dulce",
+    "alfajor",
+    "bizcocho"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "unitG": 180,
+  "unitName": "u",
+  "tags": []
+ },
+ {
+  "id": "naranja",
+  "name": "Naranja",
+  "aisle": "Frutas y verduras",
+  "fdc": 169097,
+  "fdcDesc": "Oranges, raw, all commercial varieties",
+  "per100": {
+   "kcal": 47.0,
+   "p": 0.94,
+   "c": 11.75,
+   "f": 0.12,
+   "fib": 2.4
+  },
+  "shop": {
+   "q": [
+    "naranja"
+   ],
+   "must": [
+    "naranja"
+   ],
+   "anyOf": [],
+   "not": [
+    "jugo",
+    "bebida",
+    "sabor",
+    "mermelada",
+    "gaseosa",
+    "agua",
+    "galleti",
+    "postre",
+    "yogur",
+    "budin",
+    "helado",
+    "alfajor",
+    "jalea",
+    "gelatina",
+    "polvo",
+    "te ",
+    "caramel",
+    "golosina",
+    "bizcocho",
+    "dulce",
+    "barra",
+    "ralladura",
+    "licor",
+    "fanta",
+    "tang",
+    "clight",
+    "pan de"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "unitG": 200,
+  "unitName": "u",
+  "tags": []
+ },
+ {
+  "id": "mandarina",
+  "name": "Mandarina",
+  "aisle": "Frutas y verduras",
+  "fdc": 169105,
+  "fdcDesc": "Tangerines, (mandarin oranges), raw",
+  "per100": {
+   "kcal": 53.0,
+   "p": 0.81,
+   "c": 13.34,
+   "f": 0.31,
+   "fib": 1.8
+  },
+  "shop": {
+   "q": [
+    "mandarina"
+   ],
+   "must": [
+    "mandarina"
+   ],
+   "anyOf": [],
+   "not": [
+    "jugo",
+    "bebida",
+    "sabor",
+    "gaseosa",
+    "agua",
+    "gelatina",
+    "polvo",
+    "te ",
+    "golosina",
+    "yogur",
+    "postre",
+    "helado",
+    "caramel",
+    "tang",
+    "clight",
+    "dulce"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "unitG": 110,
+  "unitName": "u",
+  "tags": []
+ },
+ {
+  "id": "pera",
+  "name": "Pera",
+  "aisle": "Frutas y verduras",
+  "fdc": 169118,
+  "fdcDesc": "Pears, raw",
+  "per100": {
+   "kcal": 57.0,
+   "p": 0.36,
+   "c": 15.23,
+   "f": 0.14,
+   "fib": 3.1
+  },
+  "shop": {
+   "q": [
+    "pera"
+   ],
+   "must": [
+    "pera"
+   ],
+   "anyOf": [],
+   "not": [
+    "jugo",
+    "pure",
+    "compota",
+    "almibar",
+    "lata",
+    "sabor",
+    "yogur",
+    "postre",
+    "bebe",
+    "papilla",
+    "sidra",
+    "dulce",
+    "cooperativa",
+    "operador",
+    "pera williams en",
+    "agua",
+    "levite",
+    "sin gas"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "unitG": 180,
+  "unitName": "u",
+  "tags": []
+ },
+ {
+  "id": "frutilla",
+  "name": "Frutillas",
+  "aisle": "Frutas y verduras",
+  "fdc": 167762,
+  "fdcDesc": "Strawberries, raw",
+  "per100": {
+   "kcal": 32.0,
+   "p": 0.67,
+   "c": 7.68,
+   "f": 0.3,
+   "fib": 2.0
+  },
+  "shop": {
+   "q": [
+    "frutilla"
+   ],
+   "must": [
+    "frutilla"
+   ],
+   "anyOf": [],
+   "not": [
+    "mermelada",
+    "yogur",
+    "sabor",
+    "congelad",
+    "postre",
+    "helado",
+    "gelatina",
+    "jugo",
+    "bebida",
+    "galleti",
+    "alfajor",
+    "polvo",
+    "caramel",
+    "golosina",
+    "licuado",
+    "leche",
+    "cereal",
+    "crema",
+    "dulce",
+    "bizcocho",
+    "chicle",
+    "torta",
+    "budin",
+    "agua",
+    "gaseosa",
+    "te ",
+    "barra",
+    "snack",
+    "topping",
+    "salsa",
+    "alimento",
+    "pulpa",
+    "lata",
+    "almibar"
+   ],
+   "base": "kg",
+   "lead": 0
+  },
+  "tags": []
+ }
+]
